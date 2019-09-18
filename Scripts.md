@@ -48,6 +48,8 @@ mkdir “%%x\AppData\Local\Microsoft\Windows\Temporary Internet Files” <br>
 PAUSE <br>
 EXIST <br>
 
+-- revisar a construção da .bat
+
 
 
 
