@@ -55,7 +55,8 @@ PAUSE <br>
 PAUSE <br>
 EXIST <br>
 
--- revisar a construção da .bat
+-- Revisar a construção da .bat <br>
+-- Sempre melhorar a .bat <br>
 
 
 
