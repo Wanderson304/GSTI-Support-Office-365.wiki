@@ -14,11 +14,7 @@ color 2  <br>
 @echo Analista de Suporte Técnico I <br>
 @echo =================================================================  <br>
 @echo Iniciando a limpeza, pressione qualquer tecla para continuar  <br>
-
 PAUSE <br>
-@echo ================================================================= <br>
-@echo ================================================================= <br>
-
 
 IF EXIST c:\windows\temp\ del /f /s /q c:\windows\temp\  <br>
 DEL /f /s /q %temp%\ <br>
@@ -28,7 +24,6 @@ DEL /f /s /q %temp%\ <br>
 PAUSE <br>
 @echo =================================================================  <br>
 @echo =================================================================  <br>
- 
 
 IF EXIST c:\windows%temp%\ del /f /s /q c:\windows%temp%\ <br>
 DEL /f /s /q %temp%\ <br>
@@ -39,7 +34,6 @@ PAUSE <br>
 @echo ================================================================= <br>
 @echo ================================================================= <br>
 
-
 IF EXIST c:\windows\prefetch\ del /f /s /q c:\windows\prefetch\ <br>
 DEL /f /s /q prefetch\ <br>
 @echo Arquivos temporários da pasta prefetch apagados com sucesso! <br>
@@ -48,7 +42,6 @@ DEL /f /s /q prefetch\ <br>
 PAUSE <br>
 @echo ================================================================= <br>
 @echo =================================================================  <br>
-
 
 @echo Arquivos temporários apagados com sucesso ! <br>
 @echo Pressione qualquer tecla para sair do programa ! <br>
