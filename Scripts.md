@@ -4,6 +4,7 @@
 [Apagar arquivos temporários](https://purainfo.com.br/script-para-limpar-os-arquivos-temporarios-de-todos-os-usuarios/)<br>
 
 Cole os script abaixo em um bloco de notas e salve com a extensão .bat <br>
+Em seguida execute o arquivo com permissão de Administrador <br>
 
 @echo off  <br>
 color 2  <br>
