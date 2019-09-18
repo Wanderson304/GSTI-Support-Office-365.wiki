@@ -6,7 +6,7 @@
 @echo off  <br>
 color 2 <br>
 @echo ================================================================= <br>
-@echo                 Wanderson Silva - Holandês <br>
+@echo                 Criado por: Wanderson Silva - Holandês <br>
 @echo                 Analista de Suporte Técnico I <br>
 @echo ================================================================= <br>
 @echo Iniciando a limpeza, pressione qualquer tecla para continuar <br>
@@ -42,5 +42,12 @@ rmdir /s /q “%%x\AppData\Local\Microsoft\Windows\Temporary Internet Files” <
 mkdir “%%x\AppData\Local\Microsoft\Windows\Temporary Internet Files” <br>
 ) <br>
 ) <br>
+
+@echo Arquivos temporários apagados com sucesso !<br>
+@echo Pressione qualquer tecla para sair do programa !<br>
+PAUSE
+EXIST
+
+
 
 
