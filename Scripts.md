@@ -45,8 +45,8 @@ mkdir “%%x\AppData\Local\Microsoft\Windows\Temporary Internet Files” <br>
 
 @echo Arquivos temporários apagados com sucesso !<br>
 @echo Pressione qualquer tecla para sair do programa !<br>
-PAUSE
-EXIST
+PAUSE <br>
+EXIST <br>
 
 
 
