@@ -6,49 +6,59 @@
 Cole os script abaixo em um bloco de notas e salve com a extensão .bat <br>
 Em seguida execute o arquivo com permissão de Administrador <br>
 
-@echo off  <br>
-color 2  <br>
-@echo ================================================================= <br>
-@echo Bat para apagar arquivos temporários temp, %temp% e prefetch <br>
-@echo =================================================================  <br>
-@echo Criado por: Wanderson Silva - Holandês  <br>
-@echo Analista de Suporte Técnico I <br>
-@echo =================================================================  <br>
-@echo Iniciando a limpeza, pressione qualquer tecla para continuar  <br>
-PAUSE <br>
+@echo off
+color 2 
+@echo.
+@echo          Bat para apagar arquivos temporarios do sistema.
+@echo.
+@echo =================================================================
+@echo.            
+@echo             Criado por: Wanderson Silva - Holandes
+@echo             Analista de Suporte Tecnico I         
+@echo.         
+@echo =================================================================
+@echo.
+@echo Limpesa iniciada...
+PAUSE
 
-IF EXIST c:\windows\temp\ del /f /s /q c:\windows\temp\  <br>
-DEL /f /s /q %temp%\ <br>
-@echo Arquivos temporários da pasta temp apagados com sucesso! <br>
-@echo Pressione uma tecla para continuar. <br>
+IF EXIST c:\windows\temp\ del /f /s /q c:\windows\temp\
+DEL /f /s /q %temp%\
+@echo.
+@echo.-----------------------------------------------------------------
+@echo Arquivos temporarios da pasta temp apagados com sucesso!
+@echo.-----------------------------------------------------------------
+@echo.
 
-PAUSE <br>
-@echo =================================================================  <br>
-@echo =================================================================  <br>
+PAUSE
+@echo.
+@echo.
 
-IF EXIST c:\windows%temp%\ del /f /s /q c:\windows%temp%\ <br>
-DEL /f /s /q %temp%\ <br>
-@echo Arquivos temporários da pasta %temp% apagados com sucesso! <br>
-@echo Pressione uma tecla para continuar. <br>
+IF EXIST c:\windows\%temp%\ del /f /s /q c:\windows\%temp%\
+DEL /f /s /q %temp%\
+@echo.
+@echo.----------------------------------------------------------------
+@echo Arquivos temporarios da pasta %temp% apagados com sucesso!
+@echo.----------------------------------------------------------------
+@echo.
 
-PAUSE <br>
-@echo ================================================================= <br>
-@echo ================================================================= <br>
+PAUSE
+@echo. 
+@echo.
 
-IF EXIST c:\windows\prefetch\ del /f /s /q c:\windows\prefetch\ <br>
-DEL /f /s /q prefetch\ <br>
-@echo Arquivos temporários da pasta prefetch apagados com sucesso! <br>
-@echo Pressione uma tecla para continuar. <br>
+IF EXIST c:\windows\prefetch\ del /f /s /q c:\windows\prefetch\
+DEL /f /s /q prefetch\
+@echo.
+@echo.---------------------------------------------------------------
+@echo Arquivos temporarios da pasta prefetch apagados com sucesso!
+@echo.---------------------------------------------------------------
+@echo.
 
-PAUSE <br>
-@echo ================================================================= <br>
-@echo =================================================================  <br>
+PAUSE
+@echo. 
 
-@echo Arquivos temporários apagados com sucesso ! <br>
-@echo Pressione qualquer tecla para sair do programa ! <br>
-PAUSE <br>
-EXIST <br>
-
+@echo Arquivos temporarios apagados com sucesso !
+PAUSE
+EXIST
 -- Revisar a construção da .bat <br>
 -- Sempre melhorar a .bat <br>
 
