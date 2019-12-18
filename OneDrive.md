@@ -25,3 +25,16 @@ https://answers.microsoft.com/pt-br/onedrive/forum/odoptions-oddesktop/como-rest
 status de arquivos no OneDrive
 
 
+OneDrive
+
+Solução de problemas
+http://windows.microsoft.com/pt-br/onedrive/troubleshoot-sync-problems/windows81
+
+
+OneDrive
+
+Perguntas frequentes
+http://windows.microsoft.com/pt-br/windows-8/onedrive-app-faq
+
+Problemas de Simcronização:
+https://support.office.com/pt-br/article/Corrigir-problemas-de-sincroniza%C3%A7%C3%A3o-do-OneDrive-83ab0d8a-8400-45b0-8dcf-dc8aa8a6bcf8#win10
