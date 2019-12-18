@@ -1,2 +1,27 @@
 
 **OneDrive**
+
+OneDrive
+
+
+Link de solicitação de suporte
+
+https://support.microsoft.com/pt-br/getsupport?oaspworkflow=start_1.0.0.0&wfname=capsub&productkey=wolmain&locale=pt-br&selectedproduct=Windows+Live+ID&selectedissue=I+am+having+trouble+signing+in&Service%3a=General+Issue&ccsid=635718671592981035&wa=wsignin1.0
+
+
+Suporte  - Solicitação de suporte
+https://onedrive.live.com/?action=feedback
+
+Ajuda do OneDrive - Suporte
+https://support.office.com/pt-br/article/Ajuda-do-OneDrive-5943c2b9-fafc-4cb4-95c0-9cc73fcabb30?ui=pt-BR&rs=pt-BR&ad=BR
+
+
+Ações básicas para erro de simcronização 
+https://support.office.com/pt-br/article/Corrigir-problemas-de-sincroniza%C3%A7%C3%A3o-do-OneDrive-83ab0d8a-8400-45b0-8dcf-dc8aa8a6bcf8#win10
+
+Como redefinir o OneDrive
+https://answers.microsoft.com/pt-br/onedrive/forum/odoptions-oddesktop/como-restaurar-o-onedrive-em-um-pc-com-windows-10/420fa8eb-64a9-475f-bfa1-14c6d59448c0
+
+status de arquivos no OneDrive
+
+
