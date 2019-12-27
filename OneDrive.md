@@ -9,8 +9,9 @@ Link de solicitação de suporte
 https://support.microsoft.com/pt-br/getsupport?oaspworkflow=start_1.0.0.0&wfname=capsub&productkey=wolmain&locale=pt-br&selectedproduct=Windows+Live+ID&selectedissue=I+am+having+trouble+signing+in&Service%3a=General+Issue&ccsid=635718671592981035&wa=wsignin1.0
 
 
-Suporte  - Solicitação de suporte
-https://onedrive.live.com/?action=feedback
+Suporte  - Solicitação de suporte <br>
+https://onedrive.live.com/?action=feedback <br>
+Suporte  - Solicitação de suporte cutt.ly/suporteonedrive (link encurtado)  <br>
 
 Ajuda do OneDrive - Suporte
 https://support.office.com/pt-br/article/Ajuda-do-OneDrive-5943c2b9-fafc-4cb4-95c0-9cc73fcabb30?ui=pt-BR&rs=pt-BR&ad=BR
