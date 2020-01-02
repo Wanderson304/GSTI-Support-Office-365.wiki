@@ -4,3 +4,4 @@
 [Documentação Office 365](https://docs.microsoft.com/pt-br/office365/) <br>
 [Comunidade do Office para Empresas](https://techcommunity.microsoft.com/t5/office-365/ct-p/Office365) <br>
 [Centro de ajuda da administração do Office 365](https://docs.microsoft.com/pt-br/office365/admin/admin-home?view=o365-worldwide) <br>
+[Central de treinamento para Administradores do Office 365](https://docs.microsoft.com/en-us/learn/m365/?redirectSourcePath=%252fen-us%252farticle%252f68cc9b95-0bdc-491e-a81f-ee70b3ec63c5) <br>
