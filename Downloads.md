@@ -1,10 +1,11 @@
 
-**Downloads **
+**Downloads**
 
 Boa tarde Time,
 Muitos de vocês já me solicitaram links de downloads do Office quando não é possível baixá-lo. Para facilitar, irei mostrar um exemplo muito simples para baixar a versão que desejar do Office 365/2019/2019 setando o ID do produto em um link padrão. Por exemplo: 
 
-http://officecdn.microsoft.com/pr/492350f6-3a01-4f97-b9c0-c7c6ddf67d60/media/pt-br/O365HomePremRetail.img
+http://officecdn.microsoft.com/pr/492350f6-3a01-4f97-b9c0-c7c6ddf67d60/media/pt-br/O365HomePremRetail.img <br>
+
 Mude o final para o produto desejado mantendo o .img <br>
 O365HomePremRetail – Essa opção é válida para o Office 365 Personal/Home Premium <br>
 O365ProPlusRetail <br>
