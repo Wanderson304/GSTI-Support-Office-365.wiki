@@ -11,4 +11,12 @@ http://pt.community.dell.com/support-forums/software/f/37/t/30518
 Del Backup End Recovery (Programa de restauaração para Windows 8 - 10)
 http://pt.community.dell.com/support-forums/software/f/78/t/30749
 
+**Erro: Office em modo Demonstração (DEMO) ou em Visualizador **<br>
+
+1. Pressione as teclas Windows+Q e digite CMD; <br>
+2. Clique com o botão direito do Mouse sobre CMD e escolha Executar como Administrador; <br>
+3. Cole os comandos abaixo e pressione Enter:  <br>
+
+REG ADD “HKCU\Software\Microsoft\Office\16.0\Common\Licensing” /V RetailDemo /T REG_DWORD /D 0 /F [Pressione Enter] <br>
+
 
