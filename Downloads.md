@@ -228,10 +228,36 @@ Baixar e instalar ou reinstalar o Office 2016 ou o Office 2013 <br>
 https://support.office.com/pt-br/article/baixar-e-instalar-ou-reinstalar-o-office-2016-ou-o-office-2013-7c695b06-6d1a-4917-809c-98ce43f86479?ui=pt-BR&rs=pt-BR&ad=BR
 
 Instalar o Office 2010  <br>
- https://support.office.com/pt-br/article/instalar-o-office-2010-1b8f3c9b-bdd2-4a4f-8c88-aa756546529d?ocmsassetID=1b8f3c9b-bdd2-4a4f-8c88-aa756546529d&ui=pt-BR&rs=pt-BR&ad=BR
+ https://support.office.com/pt-br/article/instalar-o-office-2010-1b8f3c9b-bdd2-4a4f-8c88-aa756546529d?ocmsassetID=1b8f3c9b-bdd2-4a4f-8c88-aa756546529d&ui=pt-BR&rs=pt-BR&ad=BR <br>
 
 Ativar o Office (Office 365, 2019, 2016 e 2013) e Ativar o Office que vem pré-instalado em um novo dispositivo com Windows 10 <br>
  https://support.office.com/pt-br/article/ativar-o-office-5bd38f38-db92-448b-a982-ad170b1e187e?ui=pt-BR&rs=pt-BR&ad=BR <br>
 
 Obter ajuda para a instalação do Office por meio do Microsoft HUP <br> 
  https://support.office.com/pt-br/article/obter-ajuda-para-a-instala%c3%a7%c3%a3o-do-office-por-meio-do-microsoft-hup-f682c420-ed43-42d9-96e4-235dd7708848?ui=pt-BR&rs=pt-BR&ad=BR#bkmk_hupkey <br>
+
+Office Home and Student 2010 <br>
+https://www7.downloadoffice2010.microsoft.com/row/unitdownloader.aspx?culture=pt-BR&id=g4f4453h6eaf1b220741410e96790e5247ed66f2&receipt_id=540375332&dname=O14DL.download.name.32  <br>
+
+Office Professional 2010: <br>
+https://www7.downloadoffice2010.microsoft.com/row/unitdownloader.aspx?culture=pt-BR&id=g506f643134hf4578342b166442589064d3793e30682&receipt_id=562644999&dname=O14DL.download.name.32 <br>
+
+Office Home and Business 2010: <br>
+https://www7.downloadoffice2010.microsoft.com/row/unitdownloader.aspx?culture=pt-BR&id=g4f4453h599e7844e4d0444ea2f6ae21a8fbf194&receipt_id=211128121&dname=O14DL.download.name.32 <br>
+
+Microsoft Outlook 2010  <br>
+https://www7.downloadoffice2010.microsoft.com/row/unitdownloader.aspx?culture=pt-BR&id=g506f6433h172a5aa750464f91845b34f79370d571&receipt_id=311077328&dname=O14DL.download.name.32 <br>
+
+Microsoft Office Professional Plus 2013 x86 <br>
+http://care.dlservice.microsoft.com/dl/download/7/A/B/7ABA8C7F-21F0-463E-94FF-AECCD1330BB3/OfficeProfessionalPlus_x86_pt-br.img  <br>
+
+Microsoft Office Professional Plus 2013 x64 <br>
+http://care.dlservice.microsoft.com/dl/download/7/A/B/7ABA8C7F-21F0-463E-94FF-AECCD1330BB3/OfficeProfessionalPlus_x64_pt-br.img  <br>
+ 
+Office 2011 (Home and Student, Home and Business):  <br>
+https://www7.downloadoffice2010.microsoft.com/row/unitdownloader.aspx?culture=pt-BR&id=g506f64303932hbd6db34e7cad479ea2024e570464f14d&receipt_id=550345919&dname=O14DL.download.name.32  <br>
+
+Click2Run <br>
+Office 365 (Home & University) 2013 <br>
+https://c2rsetup.officeapps.live.com/c2r/download.aspx?productReleaseID=O365HomePremRetail&platform=X86&language=pt-BR <br>
+
