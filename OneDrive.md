@@ -1,7 +1,10 @@
 
 **OneDrive**
 
-OneDrive
+**Formação**
+
+1 - [Armazenamento na nuvem com OneDrive](https://www.udemy.com/course/armazenamento-na-nuvem-com-onedrive/) <br>
+2 - [OneDrive for Business: Administration, Security and Compliance with Oliver Bartholdson](https://www.youtube.com/watch?v=nzsNJMgVbJs) <br>
 
 
 Link de solicitação de suporte
