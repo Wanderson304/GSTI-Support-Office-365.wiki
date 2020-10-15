@@ -11,6 +11,6 @@ http://www.nucleustechnologies.com/
 
 **Treinamento**
 
-[Outlook para Windows](https://www.udemy.com/course/outlook-para-windows/) <br>
-[Outlook 2016 para Mac](https://www.udemy.com/course/outlook-2016-para-mac/) <br>
+1 - [Outlook para Windows](https://www.udemy.com/course/outlook-para-windows/) <br>
+2 - [Outlook 2016 para Mac](https://www.udemy.com/course/outlook-2016-para-mac/) <br>
 
