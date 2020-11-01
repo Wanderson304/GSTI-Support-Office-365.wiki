@@ -42,3 +42,7 @@ http://windows.microsoft.com/pt-br/windows-8/onedrive-app-faq
 
 Problemas de Simcronização:
 https://support.office.com/pt-br/article/Corrigir-problemas-de-sincroniza%C3%A7%C3%A3o-do-OneDrive-83ab0d8a-8400-45b0-8dcf-dc8aa8a6bcf8#win10
+
+[Remover OneDrive via PowerShell](https://superuser.com/questions/1201530/windows10-how-do-i-uninstall-onedrive-app-via-powershell/1203340) <br>
+
+
