@@ -1,0 +1,4 @@
+**Migração**
+
+1 - [Integração do Microsoft 365 com ambientes locais](https://docs.microsoft.com/pt-br/microsoft-365/enterprise/microsoft-365-integration?view=o365-worldwide) <br>
+2 - [Configurar a sincronização de diretórios para o Microsoft 365](https://docs.microsoft.com/pt-br/microsoft-365/enterprise/set-up-directory-synchronization?view=o365-worldwide) <br>
