@@ -1,5 +1,4 @@
 **Politicas de Segurança**
 
 [Definir a política de expiração de senha para sua organização](https://docs.microsoft.com/pt-br/microsoft-365/admin/manage/set-password-expiration-policy?view=o365-worldwide) <br>
-
 [Habilitando e Gerenciando a Autenticação MFA usando o Office 365](https://dicasdeinfra.com.br/habilitando-e-gerenciando-a-autenticacao-mfa-usando-office-365/) <br>
