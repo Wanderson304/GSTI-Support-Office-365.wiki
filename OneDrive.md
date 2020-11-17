@@ -46,3 +46,4 @@ https://support.office.com/pt-br/article/Corrigir-problemas-de-sincroniza%C3%A7%
 [Remover OneDrive via PowerShell](https://superuser.com/questions/1201530/windows10-how-do-i-uninstall-onedrive-app-via-powershell/1203340) <br>
 
 
+[Remover via CMD](https://georgehenrique.com/desinstalar-o-onedrive-computador/) <br>
