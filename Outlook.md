@@ -15,3 +15,8 @@ http://www.nucleustechnologies.com/
 1 - [Curso Outlook para Windows](https://www.udemy.com/course/outlook-para-windows/) <br>
 2 - [Curso Outlook 2016 para Mac](https://www.udemy.com/course/outlook-2016-para-mac/) <br>
 
+**Outros**
+
+[Mala direta Outlook](https://www.youtube.com/watch?v=ct5r8N2uBE0) <br>
+[Email em Massa, Marketing, Servidor de Email, Outlook Ilimitado, SMTP Servidor, Criar Email, Mala Di](https://www.youtube.com/watch?v=8DG_LAYO_mo) <br>
+
