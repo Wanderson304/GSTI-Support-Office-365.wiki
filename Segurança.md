@@ -8,3 +8,5 @@
 **Outros**
 
 [Doc Rótulos de confidencialidade](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide) <br>
+[Disclaimer no Office 365 – Como configurar um Disclaimer no Exchange 2013 / Office 365 – Exchange Online](https://uniacademy.com.br/disclaimer-no-office-365-como-configurar-um-disclaimer-no-exchange-2013-office-365-exchange-online/) <br>
+[Criar assinaturas e avisos de isenção de ônus em toda a organização](https://docs.microsoft.com/pt-br/microsoft-365/admin/setup/create-signatures-and-disclaimers?view=o365-worldwide) <br>
