@@ -19,3 +19,4 @@
 [Microsoft 365 - O Microsoft 365 e a LGPD](https://www.youtube.com/watch?v=v2v2ilrqjog) <br>
 [Microsoft LGPD](https://www.microsoft.com/pt-br/lgpd) <br>
 [Jornada LGPD Microsoft](https://microsoftclub.club.hotmart.com/lesson/1461bELoOd/jornada-lgpd-microsoft) <br>
+[Gerenciamento e Proteção de Dados Sensíveis com o Microsoft 365 Enterprise!](https://www.youtube.com/watch?v=EAuIXGhBYdY) <br>
