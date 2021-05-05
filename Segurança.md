@@ -7,4 +7,4 @@
 
 **Outros**
 
-[Rótulos de confidencialidade](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide) <br>
+[Doc Rótulos de confidencialidade](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide) <br>
