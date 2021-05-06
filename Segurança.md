@@ -16,7 +16,7 @@
 
 [Microsoft 365 - Adequação a LGPD - parte 1](https://www.youtube.com/watch?v=E23gaEsHpIs) <br>
 [Microsoft 365 - Adequação a LGPD - parte 2](https://www.youtube.com/watch?v=kTApa1o4ll8) <br>
-[Microsoft 365 - O Microsoft 365 e a LGPD](https://www.youtube.com/watch?v=v2v2ilrqjog) <br>
+[Microsoft 365 - O Microsoft 365 e a LGPD](https://www.youtube.com/watch?v=v2v2ilrqjog) - OK <br>
 [Microsoft LGPD](https://www.microsoft.com/pt-br/lgpd) <br>
 [Jornada LGPD Microsoft](https://microsoftclub.club.hotmart.com/lesson/1461bELoOd/jornada-lgpd-microsoft) <br>
 [Gerenciamento e Proteção de Dados Sensíveis com o Microsoft 365 Enterprise!](https://www.youtube.com/watch?v=EAuIXGhBYdY) <br>
