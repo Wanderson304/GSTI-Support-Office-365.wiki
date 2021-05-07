@@ -15,6 +15,8 @@
 
 **LGPD Office 365**
 
+[Centro de proteção de dados da Microsoft](https://servicetrust.microsoft.com/ViewPage/TrustDocumentsV3?command=Download&downloadType=Document&downloadId=c1e649bf-9716-4425-bbe3-c26f865279e3&tab=7f51cb60-3d6c-11e9-b2af-7bb9f5d2d913&docTab=7f51cb60-3d6c-11e9-b2af-7bb9f5d2d913_FAQ_and_White_Papers) - Muito últil<br>
+
 [Microsoft 365 - Adequação a LGPD - parte 1](https://www.youtube.com/watch?v=E23gaEsHpIs) <br>
 [Microsoft 365 - Adequação a LGPD - parte 2](https://www.youtube.com/watch?v=kTApa1o4ll8) <br>
 [Microsoft 365 - O Microsoft 365 e a LGPD](https://www.youtube.com/watch?v=v2v2ilrqjog) - OK <br>
