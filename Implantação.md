@@ -6,6 +6,7 @@
 **Outros**
 
 [OFFICE DEPLOYMENT TOOL GUIDE](https://www.trustedtechteam.com/pages/office-deployment-tool-guide) <br>
+[Windows Server 2019 - Instalação do Office 365 via GPO](https://www.criandobits.com.br/windows_server/instalar-office365-via-gpo) <br>
 [Deploy Office Click-to-Run via GPO](https://www.youtube.com/watch?v=CusfxEjrVDQ]) <br>
 [Instalar Office mediante GPO](https://www.youtube.com/watch?v=W1dKwIvNbnI) <br>
 [How to install Office 2019 using ODT (Office Deployment Tool)](https://www.youtube.com/watch?v=_Tfs8tRLP1g) <br>
