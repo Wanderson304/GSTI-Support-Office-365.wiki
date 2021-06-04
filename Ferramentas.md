@@ -4,3 +4,6 @@
 - [ldFix](https://jadsonalves.com.br/como-configurar-o-ldfix-directory-synchronization-error-remediation-tool/) <br>
 - [Office OffCAT](https://support.microsoft.com/en-us/topic/office-configuration-analyzer-tool-offcat-information-ec1144cc-64b2-cd0f-b20e-0a27a64a7214) <br>
 - [SARA](https://www.microsoft.com/en-us/download/100607) <br>
+- [Teste SMTP via telnet I](https://belsininformatica.com.br/servicos/visita-tecnica/) <br>
+- [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
+- [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
