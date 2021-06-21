@@ -19,4 +19,5 @@ http://www.nucleustechnologies.com/
 
 [Mala direta Outlook](https://www.youtube.com/watch?v=ct5r8N2uBE0) <br>
 [Email em Massa, Marketing, Servidor de Email, Outlook Ilimitado, SMTP Servidor, Criar Email, Mala Di](https://www.youtube.com/watch?v=8DG_LAYO_mo) <br>
+[Agrupar ou desagrupar mensagens em sua Caixa de Entrada](https://support.microsoft.com/pt-br/office/agrupar-ou-desagrupar-mensagens-em-sua-caixa-de-entrada-c6d17df3-8488-42b2-a773-278686205478) <br>
 
