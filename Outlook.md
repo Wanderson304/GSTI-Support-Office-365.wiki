@@ -21,3 +21,7 @@ http://www.nucleustechnologies.com/
 [Email em Massa, Marketing, Servidor de Email, Outlook Ilimitado, SMTP Servidor, Criar Email, Mala Di](https://www.youtube.com/watch?v=8DG_LAYO_mo) <br>
 [Agrupar ou desagrupar mensagens em sua Caixa de Entrada](https://support.microsoft.com/pt-br/office/agrupar-ou-desagrupar-mensagens-em-sua-caixa-de-entrada-c6d17df3-8488-42b2-a773-278686205478) <br>
 
+[Aprenda a criar uma agenda compartilhada usando o recurso “Grupos”, do Office 365](https://cionanuvem.com.br/agenda-compartilhada-no-grupos-do-office-365/) <br>
+[Trabalhando com o calendário do Office 365](https://www.udesc.br/arquivos/udesc/id_cpmenu/5703/Trabalhando_com_o_calendario_do_Office_365_15008684746203_5703.pdf) <br>
+[Compartilhamento de calendário e contatos no Microsoft 365](https://docs.microsoft.com/pt-br/outlook/troubleshoot/calendaring/how-to-share-calendar-and-contacts) <br>
+
