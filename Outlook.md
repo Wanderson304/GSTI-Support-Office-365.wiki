@@ -25,4 +25,5 @@ Recuperação, configurações
 [Trabalhando com o calendário do Office 365](https://www.udesc.br/arquivos/udesc/id_cpmenu/5703/Trabalhando_com_o_calendario_do_Office_365_15008684746203_5703.pdf) <br>
 [Compartilhamento de calendário e contatos no Microsoft 365](https://docs.microsoft.com/pt-br/outlook/troubleshoot/calendaring/how-to-share-calendar-and-contacts) - **Doc Oficial** <br>
 [Desbloquear downloads de imagens de todas as mensagens](https://support.microsoft.com/pt-br/office/bloquear-ou-desbloquear-downloads-autom%C3%A1ticos-de-imagens-em-mensagens-de-email-15e08854-6808-49b1-9a0a-50b81f2d617a) <br>
+[Compartilhar calendário no Outlook](https://suporte.ripbr.com.br/hc/pt-br/articles/115013125468-Compartilhar-calend%C3%A1rio-Outlook) <br>
 
