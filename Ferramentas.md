@@ -8,3 +8,4 @@
 - [Teste SMTP via telnet I](https://belsininformatica.com.br/servicos/visita-tecnica/) <br>
 - [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
 - [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
+- [Testconnectivity Microsoft](https://testconnectivity.microsoft.com/tests/o365) - Ferramentas Microsoft de teste de conexão <br>
