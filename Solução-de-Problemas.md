@@ -2,6 +2,7 @@
 **Solução de Problemas**
 
 [Solução de Problemas de Produtos do Office](https://docs.microsoft.com/pt-br/office/troubleshoot/client) <br>
+[Solução de problemas para administradores e profissionais de TI](https://docs.microsoft.com/pt-br/microsoftteams/troubleshoot/) <br>
 
 
 
