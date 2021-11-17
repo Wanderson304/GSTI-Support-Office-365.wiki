@@ -16,3 +16,4 @@
 
 [Get started with PowerShell for Microsoft 365](https://docs.microsoft.com/en-us/microsoft-365/enterprise/getting-started-with-microsoft-365-powershell?view=o365-worldwide) <br>
 [Manage Microsoft 365 with PowerShell](https://docs.microsoft.com/en-us/microsoft-365/enterprise/manage-microsoft-365-with-microsoft-365-powershell?view=o365-worldwide) <br> 
+[Manage Microsoft 365 user accounts, licenses, and groups with PowerShell](https://docs.microsoft.com/en-us/microsoft-365/enterprise/manage-user-accounts-and-licenses-with-microsoft-365-powershell?view=o365-worldwide) <br>
