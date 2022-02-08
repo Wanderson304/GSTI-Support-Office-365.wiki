@@ -10,6 +10,11 @@
 
 **Outros**
 
+[Básico e Gratuito de Power Automate](https://www.youtube.com/watch?v=_fmsWFZo_cc) <br>
+[Microsoft Flow/Power Automate para Iniciantes](https://www.udemy.com/course/microsoft-flow-para-iniciantes/) <br>
+[Power Automate para Sharepoint Inicio](https://www.udemy.com/course/power-automate-inicio/) <br>
+[Microsoft Power Automate Automatiza Procesos](https://www.udemy.com/course/microsoft-flow-para-iniciantes/) <br>
+
 [Como e por onde começar a usar o Microsoft Power Automate](https://www.trinapse.com.br/blog/como-comecar-usar-power-automate/) <br>
 [Como criar um fluxo de Aprovações no Power Automate e Sharepoint - Tutorial Completo passo a passo](https://www.youtube.com/watch?v=y2MHisFflTk) <br>
 
