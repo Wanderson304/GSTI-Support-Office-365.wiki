@@ -17,3 +17,7 @@ Em Prompt de Comando (Admin), execute uma linha por vez, pressionando Enter ao f
 
 Cd C:\Program Files\Microsoft Office\Office16  <br>
 Cscript ospp.vbs /rearm  <br>
+
+**Ativar o Office sem ativador**
+
+[Ativar Office sem ativador](http://spelunkatv.blogspot.com/2019/03/ativar-office-2013-sem-ativador-pelo.html) <br>
