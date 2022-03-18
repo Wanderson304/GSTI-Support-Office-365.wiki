@@ -22,6 +22,8 @@ Cscript ospp.vbs /rearm  <br>
 
 [Ativar Office sem ativador](http://spelunkatv.blogspot.com/2019/03/ativar-office-2013-sem-ativador-pelo.html) <br>
 
+[Remover chaves de ativação](https://answers.microsoft.com/pt-br/msoffice/forum/all/remover-office-2016-para-instalar-office-365/76184c0c-e642-4158-ac0f-53b42e8e906a) <br>
+
 **Varias Chaves de ativação**
 
 Key ( Time：2014-09-11 09:08:04.623 )	Remaining Counts	Key Type	Supported Products <br>
