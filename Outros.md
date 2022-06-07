@@ -6,3 +6,4 @@
 [Como Enviar um Email Usando a Telnet](https://pt.wikihow.com/Enviar-um-Email-Usando-a-Telnet) <br>
 [Remover linhas de quebra de páginas](https://www.youtube.com/watch?v=j04TBPzzdwM) <br>
 [Solução de problema - Pratica 2](https://expert365.com.br/obrigado-resolucao-problema-ambiente-hibrido/?src=resolucao-problema-ambiente-hibrido) <br>
+[**[Termo contrato de serviço conta MIcrosoft]**](https://www.microsoft.com/pt-br/servicesagreement/) <br>
