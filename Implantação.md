@@ -1,5 +1,6 @@
 **Implantação**
 
+[Doc Guia de implantação para aplicativos do Microsoft 365](https://docs.microsoft.com/en-us/deployoffice/deployment-guide-microsoft-365-apps) <br>
 [Office ODT](https://docs.microsoft.com/pt-br/deployoffice/overview-office-deployment-tool) <br>
 [Apps Admin Center](https://config.office.com/) <br>
 
