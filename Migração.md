@@ -7,3 +7,7 @@
 **Ferramentas**
 
 [Bittitan](https://www.bittitan.com/) <br>
+
+**Outros**
+
+[Visão geral do processo de migração do G Suite no Exchange Online](https://learn.microsoft.com/pt-br/exchange/mailbox-migration/how-it-all-works-in-the-backend) <br>
