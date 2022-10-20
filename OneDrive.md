@@ -47,3 +47,5 @@ https://support.office.com/pt-br/article/Corrigir-problemas-de-sincroniza%C3%A7%
 [Remover via CMD](https://georgehenrique.com/desinstalar-o-onedrive-computador/) <br>
 [Remover OneDrive via PowerShell](https://superuser.com/questions/1201530/windows10-how-do-i-uninstall-onedrive-app-via-powershell/1203340) <br>
 [Como corrigir “Uma versão mais recente do OneDrive está instalada”](https://support.microsoft.com/pt-br/office/como-corrigir-uma-vers%C3%A3o-mais-recente-do-onedrive-est%C3%A1-instalada-f3d9a1d2-c8c2-426d-9332-dfc8a4af59fa) <br>
+[How to Install / Uninstall OneDrive in Windows 10 with setup.exe ](https://www.top-password.com/blog/install-uninstall-onedrive-in-windows-10/) - [[ TOP ]]<br>
+[How to install or uninstall OneDrive with WinGet on Windows 11](https://pureinfotech.com/install-uninstall-onedrive-winget-command-windows-11-10/) <br>
