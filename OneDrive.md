@@ -49,3 +49,4 @@ https://support.office.com/pt-br/article/Corrigir-problemas-de-sincroniza%C3%A7%
 [Como corrigir “Uma versão mais recente do OneDrive está instalada”](https://support.microsoft.com/pt-br/office/como-corrigir-uma-vers%C3%A3o-mais-recente-do-onedrive-est%C3%A1-instalada-f3d9a1d2-c8c2-426d-9332-dfc8a4af59fa) <br>
 [How to Install / Uninstall OneDrive in Windows 10 with setup.exe ](https://www.top-password.com/blog/install-uninstall-onedrive-in-windows-10/) - [[ TOP ]]<br>
 [How to install or uninstall OneDrive with WinGet on Windows 11](https://pureinfotech.com/install-uninstall-onedrive-winget-command-windows-11-10/) <br>
+[Resetar OneDrive](https://support.microsoft.com/pt-br/office/redefinir-o-onedrive-34701e00-bf7b-42db-b960-84905399050c) <br>
