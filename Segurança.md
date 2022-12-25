@@ -14,6 +14,7 @@
 [Criar assinaturas e avisos de isenção de ônus em toda a organização](https://docs.microsoft.com/pt-br/microsoft-365/admin/setup/create-signatures-and-disclaimers?view=o365-worldwide) <br>
 [Avisos de isenção de responsabilidade de mensagens em toda a organização, assinaturas, rodapés ou headers no Exchange Online](https://docs.microsoft.com/pt-br/exchange/security-and-compliance/mail-flow-rules/disclaimers-signatures-footers-or-headers) <br>
 [**MFA with Conditional Access - Office 365**](https://www.youtube.com/watch?v=i9lV6H1lcAI) <br>
+[**3 três métodos de ativar a autenticação multifator (MFA) para os usuários do Azure Active Directory**](https://www.youtube.com/watch?v=dSfO2AtnWQ4) <br>
 
 **LGPD Office 365**
 
