@@ -6,6 +6,7 @@
 [Status de serviço Office 365 - Twitter](https://twitter.com/MSFT365Status) <br>
 
 [Comunidade de suporte Office 365](https://answers.microsoft.com/pt-br/msoffice/forum?sort=LastReplyDate&dir=Desc&tab=All&status=all&mod=&modAge=&advFil=&postedAfter=&postedBefore=&threadType=All&isFilterExpanded=false&page=1) <br>
+[Comunidade Tech Office 365](https://techcommunity.microsoft.com/t5/office-365/ct-p/Office365) <br>
 
 **Outros**
 
