@@ -15,6 +15,7 @@
 [Avisos de isenção de responsabilidade de mensagens em toda a organização, assinaturas, rodapés ou headers no Exchange Online](https://docs.microsoft.com/pt-br/exchange/security-and-compliance/mail-flow-rules/disclaimers-signatures-footers-or-headers) <br>
 [**MFA with Conditional Access - Office 365**](https://www.youtube.com/watch?v=i9lV6H1lcAI) <br>
 [**3 três métodos de ativar a autenticação multifator (MFA) para os usuários do Azure Active Directory**](https://www.youtube.com/watch?v=dSfO2AtnWQ4) <br>
+[Export Office 365 users MFA status with PowerShell](https://www.alitajran.com/export-office-365-users-mfa-status-with-powershell/) - [[TOP]]<br>
 
 **LGPD Office 365**
 
