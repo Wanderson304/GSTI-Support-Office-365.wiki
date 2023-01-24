@@ -31,7 +31,14 @@ Seguir para certificação ...
 
 **PL-200**
 
-[????]() <br>
+[Orientações sobre a certificação](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4CcQL) <br>
+
+[Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/en-us/certifications/exams/pl-200) <br>
+[Exam Prep : PL 200 - Microsoft Power Platform Functional Consultant](https://www.youtube.com/watch?v=7Y6sK-fkVjA) <br>
+[PL 200 Microsoft Power Platform Functional Consultant Latest Real exam question and answers](https://www.youtube.com/watch?v=AxCh0IDwDeM) <br>
+[PL-100 Certification Exam Preparation Workshop | Power Platform App Maker Associate - Fast-Track](https://www.youtube.com/watch?v=UPAP3nDQu-Q) <br>
+[Microsoft Power Platform Functional Consultant | PL-200 | Exam Preparation](https://www.youtube.com/watch?v=EheTYqbYrS8) <br>
+
 
 
 
