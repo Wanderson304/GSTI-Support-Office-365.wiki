@@ -14,7 +14,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 
 **Outros**
 
-[????](????) <br>
+[????]() <br>
 
 **Certificação**
 
@@ -28,8 +28,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 
 **PL-200**
 
-[]() <br>
-[]() <br>
-[]() <br>
+[[????]() <br>]() <br>
+
 
 
