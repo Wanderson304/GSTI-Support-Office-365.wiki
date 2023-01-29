@@ -3,7 +3,7 @@
 [Doc Power Platform](https://learn.microsoft.com/en-us/power-platform/) <br>
 
 
-[Introdução Power Platform](https://www.youtube.com/playlist?list=PLiwjOtI_zamP-q4_0cj91f_qincdi3nni) - Aula 08 - 00:00:00 <br>
+[Introdução Power Platform](https://www.youtube.com/playlist?list=PLiwjOtI_zamP-q4_0cj91f_qincdi3nni) - Aula 09 - 00:00:00 <br>
 [Introdução Power Platform II](https://www.youtube.com/watch?v=xIj9Yt7gWoE&list=PLyB2pxkSD_zfofrOICb4c5yICXJ1v82E7) <br>
 [Curso Power Platform completo e gratuito com certificado- O que é Power Platform?](https://www.youtube.com/watch?v=rzGvTW1qpf0) <br>
 [Power Apps](https://www.youtube.com/watch?v=kZT0zaxR5nw&list=PLiwjOtI_zamOFjNWT2xYrijCoXTivaZex) <br>
