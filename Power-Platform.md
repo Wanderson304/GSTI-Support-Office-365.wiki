@@ -29,7 +29,7 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 [PL-900 | Microsoft Power Platform Fundamentals Certification | Questions](https://www.youtube.com/watch?v=obLTYS443SE&list=PLQ2ktTy9rkliMcsm_ItoNQFLxiEnBOUdo) <br>
 
 [Ultima leitura - trilha oficial Microsoft](https://learn.microsoft.com/pt-br/training/paths/power-plat-fundamentals/) <br> 
-[Ultima leitura - trilha oficial Microsoft - libera Voucher](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/3127bg3ee7z0?WT.mc_id=cloudskillschallenge_B7BFF832-B9EC-495C-8213-26471EB30B38) <br>
+[Ultima leitura - trilha oficial Microsoft II - libera Voucher](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/3127bg3ee7z0?WT.mc_id=cloudskillschallenge_B7BFF832-B9EC-495C-8213-26471EB30B38) <br>
 
 Seguir para certificação ...
 
