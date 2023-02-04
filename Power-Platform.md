@@ -18,6 +18,13 @@ Associado a [Power-Automate](https://github.com/Wanderson304/GSTI-Support-Office
 **Outros**
 
 [PL-400: Microsoft Power Platform Developer](https://www.udemy.com/course/pl-400-microsoft-power-platform-developer-course/) <br>
+[Trabalhar com portais do Power Apps](https://learn.microsoft.com/pt-br/training/paths/work-power-apps-portals/) <br>
+[Administração de portais do Power Apps](https://learn.microsoft.com/pt-br/training/modules/portals-administration/) <br>
+
+[O que é o power apps portal e como criar sites sem código](https://www.youtube.com/watch?v=Q4YXQTh_FZM) <br>
+[Criando um Portal com o Power Apps Portals](https://www.youtube.com/watch?v=epcQlhnwyXE) <br>
+[Criando seu site no Power Apps Portals](https://www.youtube.com/watch?v=RAdL5aJa7_E) <br>
+[Customizando um Portal no Power Apps Portals](https://www.youtube.com/watch?v=3jmo9mPLRBc) <br>
 
 **Certificação**
 
