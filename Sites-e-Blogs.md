@@ -5,6 +5,8 @@ Sites e Blogs
 [Office 365 Brasi](https://www.office365brasil.com.br/) <br>
 [Manageengine](https://www.manageengine.com/br/) <br>
 [Sites de treinamento Microsoft](https://docs.microsoft.com/pt-br/learn/m365/) <br>
-[COnsultor Senior - Youtube](https://www.youtube.com/channel/UCJz97ko6LlQdzbxLRtL6zNA) - Muitas Dicas <br>
+[Consultor Senior - Youtube](https://www.youtube.com/channel/UCJz97ko6LlQdzbxLRtL6zNA) - Muitas Dicas <br>
 [Ali Tajran](https://www.alitajran.com/change-users-upn-with-powershell/#:~:text=On%20the%20Active%20Directory%20Domains,The%20UPN%20is%20added%20successfully) <br>
 [Sharepointmavem](https://sharepointmaven.com/category/sharepoint/) 
+[Andy Malone MVP](https://www.youtube.com/@AndyMaloneUK) <br>
+[John Savill's Technical Training](https://www.youtube.com/@NTFAQGuy) <br>
