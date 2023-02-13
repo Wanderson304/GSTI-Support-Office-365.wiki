@@ -1,6 +1,10 @@
 
 **Outlook**
 
+[Doc Microsoft Outlook]() <br>
+[Doc Solução de problemas Microsoft Outlook](https://learn.microsoft.com/pt-br/outlook/troubleshoot/performance/outlook-not-responding-error-or-outlook-freezes) <br>
+[Doc de desenvolvedor do Outlook](https://learn.microsoft.com/pt-br/outlook/) <br>
+
 
 Recuperação, configurações
 
