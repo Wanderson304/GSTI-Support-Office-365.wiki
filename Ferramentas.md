@@ -9,4 +9,5 @@
 - [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
 - [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
 - [Testconnectivity Microsoft](https://testconnectivity.microsoft.com/tests/o365) - Ferramentas Microsoft de teste de conexão <br>
-[Automatizar assinaturas](https://hands4it.com.br/assinaturas/) 
+- [Automatizar assinaturas](https://hands4it.com.br/assinaturas/) 
+- [SCANPST.EXE](https://www.youtube.com/watch?v=HJGggNURDyA) - Reparo de arquivo de e-mail do Outlook 
