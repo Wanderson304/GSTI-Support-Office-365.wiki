@@ -32,3 +32,4 @@ Recuperação, configurações
 [Compartilhar calendário no Outlook](https://suporte.ripbr.com.br/hc/pt-br/articles/115013125468-Compartilhar-calend%C3%A1rio-Outlook) <br>
 [OUTLOOK LENTO? EXCEL LENTO? RESOLVA Agora Mesmo! | Super DICA!](https://www.youtube.com/watch?v=eaMIno0UrI4&t=210s) ***** <br>
 [Local onde fica a ferramenta SCANPST.exe](https://recoverit.wondershare.com.br/email-repair/find-scanpst-location-in-outlook.html) <br>
+[Linha de comando para gerenciar e corrigir problemas do Outlook](https://www.howto-outlook.com/howto/commandlineswitches.htm) - [[ TOP ]] <br>
