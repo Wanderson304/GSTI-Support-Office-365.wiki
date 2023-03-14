@@ -31,4 +31,4 @@ Recuperação, configurações
 [Desbloquear downloads de imagens de todas as mensagens](https://support.microsoft.com/pt-br/office/bloquear-ou-desbloquear-downloads-autom%C3%A1ticos-de-imagens-em-mensagens-de-email-15e08854-6808-49b1-9a0a-50b81f2d617a) <br>
 [Compartilhar calendário no Outlook](https://suporte.ripbr.com.br/hc/pt-br/articles/115013125468-Compartilhar-calend%C3%A1rio-Outlook) <br>
 [OUTLOOK LENTO? EXCEL LENTO? RESOLVA Agora Mesmo! | Super DICA!](https://www.youtube.com/watch?v=eaMIno0UrI4&t=210s) ***** <br>
-
+[Local onde fica a ferramenta SCANPST.exe](https://recoverit.wondershare.com.br/email-repair/find-scanpst-location-in-outlook.html) <br>
