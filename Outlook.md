@@ -32,4 +32,5 @@ Recuperação, configurações
 [OUTLOOK LENTO? EXCEL LENTO? RESOLVA Agora Mesmo! | Super DICA!](https://www.youtube.com/watch?v=eaMIno0UrI4&t=210s) ***** <br>
 [Local onde fica a ferramenta SCANPST.exe](https://recoverit.wondershare.com.br/email-repair/find-scanpst-location-in-outlook.html) <br>
 [Linha de comando para gerenciar e corrigir problemas do Outlook](https://www.howto-outlook.com/howto/commandlineswitches.htm) - [[ TOP ]] <br>
-[Baixar e-mail antigos no Outlook](https://recoverit.wondershare.com.br/email-tips/recover-outlook-emails.html) <br> 
+[Baixar e-mail antigos no Outlook](https://recoverit.wondershare.com.br/email-tips/recover-outlook-emails.html) <br>
+[Compartilhar um calendário do Outlook com outras pessoas](https://support.microsoft.com/pt-br/office/compartilhar-um-calend%C3%A1rio-do-outlook-com-outras-pessoas-353ed2c1-3ec5-449d-8c73-6931a0adab88) <br> 
