@@ -12,4 +12,4 @@
 - [Automatizar assinaturas](https://hands4it.com.br/assinaturas/) 
 - [SCANPST.EXE](https://www.youtube.com/watch?v=HJGggNURDyA) - Reparo de arquivo de e-mail do Outlook 
 - [Outras ferramentas de DNS, dominio e E-mails](https://cybersecuritynews.com/smtp-test-tools/?fbclid=IwAR0AMCNo2PcnslY60Fbr667e84lNz9s2cOkzgMK3W0hCdK6U9oxxpNFPCNk) - [[TOP]]
-- [Outlook Transfer](https://www.outlooktransfer.com/) <br>
+- [Outlook Transfer](https://www.outlooktransfer.com/) - [[ TOP ]]<br>
