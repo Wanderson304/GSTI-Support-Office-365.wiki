@@ -6,6 +6,8 @@
 - [Ferramentas de deploy e troubleshooting](https://www.youtube.com/watch?v=YXsz4tpCJYs&list=PL-RFNleZtgSDLILPJGccVva3gbY3kE7Mp&index=8) <br>
 - [ldFix](https://jadsonalves.com.br/como-configurar-o-ldfix-directory-synchronization-error-remediation-tool/) <br>
 - [Azure Websites](https://mha.azurewebsites.net/) - Analisar cabeçalho de e-mail<br>
+- [Talos Cisco](https://talosintelligence.com/?_ga=2.106799755.906551272.1702609506-906295981.1702609506) - Verificar reputação de e-mail/dominio<br>
+
 
 - [SARA](https://www.microsoft.com/en-us/download/100607) <br>
 - [SharePoint (SPMT)](https://docs.microsoft.com/pt-br/sharepointmigration/introducing-the-sharepoint-migration-tool) - Ferramenta de migração <br>
