@@ -7,3 +7,4 @@
 [Remover linhas de quebra de páginas](https://www.youtube.com/watch?v=j04TBPzzdwM) <br>
 [Solução de problema - Pratica 2](https://expert365.com.br/obrigado-resolucao-problema-ambiente-hibrido/?src=resolucao-problema-ambiente-hibrido) <br>
 [**[Termo contrato de serviço conta MIcrosoft]**](https://www.microsoft.com/pt-br/servicesagreement/) <br>
+[How to remove “Add shortcut to OneDrive” in SharePoint Online?](https://www.sharepointdiary.com/2021/05/how-to-remove-add-shortcut-to-onedrive-in-sharepoint-online.html) <br>
