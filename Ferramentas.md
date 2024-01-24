@@ -8,7 +8,7 @@
 - [Azure Websites](https://mha.azurewebsites.net/) - Analisar cabeçalho de e-mail<br>
 - [Powerdmarc](https://powerdmarc.com/pt/dkim-record-lookup/) - Consultar propagação de DKIM <br>
 - [MXtoolbox DMARC(https://mxtoolbox.com/dmarc.aspx) - Consultar DMARC<br>
-- [Talos Cisco](https://talosintelligence.com/?_ga=2.106799755.906551272.1702609506-906295981.1702609506) - Verificar reputação de e-mail/dominio<br>
+- [Talos Cisco](https://talosintelligence.com/?_ga=2.106799755.906551272.1702609506-906295981.1702609506) - Verificar reputação de e-mail/dominio - [Niveis de reputação](https://support.talosintelligence.com/docs/web-rep-levels/)<br>
 
 
 - [SARA](https://www.microsoft.com/en-us/download/100607) <br>
