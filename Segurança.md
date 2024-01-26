@@ -1,6 +1,8 @@
 
 **Segurança**
 
+[Doc Microsoft Defender para Office 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/?view=o365-worldwide) <br>
+
 [Segurança no Office 365](https://docs.microsoft.com/pt-br/microsoft-365/security/?view=o365-worldwide) <br>
 [Documentação de autenticação do Azure Active Directory](https://docs.microsoft.com/pt-br/azure/active-directory/authentication/) <br>
 [Site para Hablitar aplicativo MFA](https://account.activedirectory.windowsazure.com/proofup.aspx?proofup=1) - [Manual de implatação](https://docs.microsoft.com/pt-br/azure/active-directory/authentication/concept-mfa-howitworks)<br>
