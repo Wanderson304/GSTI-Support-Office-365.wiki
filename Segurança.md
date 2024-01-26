@@ -6,6 +6,8 @@
 [Site para Hablitar aplicativo MFA](https://account.activedirectory.windowsazure.com/proofup.aspx?proofup=1) - [Manual de implatação](https://docs.microsoft.com/pt-br/azure/active-directory/authentication/concept-mfa-howitworks)<br>
 [Documentação Conditional Access](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-all-users-mfa) <br>
 
+[How you can Implement Zero trust Model in your org.| Microsoft Security](https://www.youtube.com/watch?v=dOVvsitdcjY&list=PLnofsbkCZrWnN96_-7YGLuiT4GtIJHlhi) <br>
+
 **Outros**
 
 [Doc Rótulos de confidencialidade](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide) <br>
