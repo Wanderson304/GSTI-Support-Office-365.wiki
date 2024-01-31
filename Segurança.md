@@ -21,6 +21,7 @@
 [**MFA with Conditional Access - Office 365**](https://www.youtube.com/watch?v=i9lV6H1lcAI) <br>
 [**3 três métodos de ativar a autenticação multifator (MFA) para os usuários do Azure Active Directory**](https://www.youtube.com/watch?v=dSfO2AtnWQ4) <br>
 [Export Office 365 users MFA status with PowerShell](https://www.alitajran.com/export-office-365-users-mfa-status-with-powershell/) - [[TOP]]<br>
+[Como alterar o método MFA padrão dos usuários do Microsoft 365 para usar App e extrair lista de quem, está usando MFA](https://o365info.com/change-microsoft-365-users-default-mfa-method/) - [[TOP]]<br>
 
 **LGPD Office 365**
 
