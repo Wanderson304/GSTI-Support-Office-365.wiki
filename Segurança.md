@@ -12,6 +12,7 @@
 
 **Outros**
 
+[Central de Segurança do Microsoft 365](https://www.youtube.com/watch?app=desktop&v=J1ehxA4c6jE) <br>
 [Doc Rótulos de confidencialidade](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide) <br>
 [Use rótulos de confidencialidade para proteger o conteúdo do Microsoft Teams, grupos do Microsoft 365 e sites do SharePoint](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels-teams-groups-sites?view=o365-worldwide) <br>
 [Disclaimer no Office 365 – Como configurar um Disclaimer no Exchange 2013 / Office 365 – Exchange Online](https://uniacademy.com.br/disclaimer-no-office-365-como-configurar-um-disclaimer-no-exchange-2013-office-365-exchange-online/) <br>
