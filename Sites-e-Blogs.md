@@ -2,6 +2,7 @@
 Sites e Blogs
 
 [Comunidade Microsoft 365 Oficial](https://techcommunity.microsoft.com/t5/microsoft-365/ct-p/microsoft365) <br>
+[O365info.com](https://o365info.com/change-microsoft-365-users-default-mfa-method/) - [[TOP]] <br>
 [Office 365 Brasi](https://www.office365brasil.com.br/) <br>
 [Manageengine](https://www.manageengine.com/br/) <br>
 [Sites de treinamento Microsoft](https://docs.microsoft.com/pt-br/learn/m365/) <br>
