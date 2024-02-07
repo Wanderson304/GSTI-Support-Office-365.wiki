@@ -24,3 +24,9 @@
 - [Outras ferramentas de DNS, dominio e E-mails](https://cybersecuritynews.com/smtp-test-tools/?fbclid=IwAR0AMCNo2PcnslY60Fbr667e84lNz9s2cOkzgMK3W0hCdK6U9oxxpNFPCNk) - [[TOP]]
 - [Outlook Transfer](https://www.outlooktransfer.com/) - [[ TOP ]]<br>
 - [Teste de caixa de correio](https://aka.ms/PillarArchiveMailbox) - Precisar logar para usar o serviço (Ver limite de tamanho) <br>
+
+**Outros**
+
+[Serie sobre DMARC Policy to Reject or Quarantine](https://www.valimail.com/email-security-best-practices/how-to-configure-dmarc-policy-to-reject-or-quarantine/#:~:text=The%20warning%20%E2%80%9CDMARC%20quarantine%20reject,or%20reject%20non%2Dcompliant%20mail.) <br>
+[How do I fix “DMARC Policy is Not Enabled” in 2024?](https://powerdmarc.com/dmarc-policy-not-enabled/) <br>
+[Tutorial: implementação recomendada do DMARC](https://support.google.com/a/answer/10032473?hl=pt-BR) <br>
