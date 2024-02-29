@@ -7,7 +7,7 @@
 [Documentação de autenticação do Azure Active Directory](https://docs.microsoft.com/pt-br/azure/active-directory/authentication/) <br>
 [Site para Hablitar aplicativo MFA](https://account.activedirectory.windowsazure.com/proofup.aspx?proofup=1) - [Manual de implatação](https://docs.microsoft.com/pt-br/azure/active-directory/authentication/concept-mfa-howitworks)<br>
 [Documentação Conditional Access](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-all-users-mfa) <br>
-
+[Deep Dive Anti-Spam no Microsoft 365](https://www.youtube.com/watch?v=m5wiCboMG7o&t=2s) <br>
 [How you can Implement Zero trust Model in your org.| Microsoft Security](https://www.youtube.com/watch?v=dOVvsitdcjY&list=PLnofsbkCZrWnN96_-7YGLuiT4GtIJHlhi) <br>
 
 **Outros**
