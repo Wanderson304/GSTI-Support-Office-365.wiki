@@ -1,5 +1,6 @@
 **Ferramentas**
 
+- [admindroid](https://admindroid.com/getting-started-with-admindroid) - Relatórios do Office 365<br>
 - [MXtoolbox](https://mxtoolbox.com/) - Varias ferramentas de troubleshooting de e-mail <br>
 - [Site24x7](https://www.site24x7.com/pt/tools/) - Varias ferramentas de troubleshooting de e-mail<br>
 - [Office OffCAT](https://support.microsoft.com/en-us/topic/office-configuration-analyzer-tool-offcat-information-ec1144cc-64b2-cd0f-b20e-0a27a64a7214)  - Varias ferramentas de troubleshooting de e-mail<br>
