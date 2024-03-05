@@ -8,18 +8,19 @@
 3 - [ Como configurar o OneDrive](https://www.youtube.com/watch?v=VgZWGOt8C-E) <br>
 
 
-LinkS de solicitação de suporte
+**Link de úteis**
 
 [Página de Suporte Geral do OneDrive](https://support.microsoft.com/pt-br/onedrive?from=AnswersOneDrive) - [[TOP]] <br>
 [Ajuda do OneDrive - Suporte Geral](https://support.office.com/pt-br/article/Ajuda-do-OneDrive-5943c2b9-fafc-4cb4-95c0-9cc73fcabb30?ui=pt-BR&rs=pt-BR&ad=BR) <br>
 [Status e rrro de sincronização](https://support.office.com/pt-br/article/Corrigir-problemas-de-sincroniza%C3%A7%C3%A3o-do-OneDrive-83ab0d8a-8400-45b0-8dcf-dc8aa8a6bcf8#win10) - [[TOP]]<br> 
 
+
+**Link de solicitação de suporte (Suporet da Microsoft)**
+
 [Suporte  - Solicitação de suporte](https://onedrive.live.com/?action=feedback) <br>
 [Suporte  - Solicitação de suporte]( cutt.ly/suporteonedrive) - (link encurtado)  <br>
 
-
 [Perguntas frequentes](http://windows.microsoft.com/pt-br/windows-8/onedrive-app-faq) <br/>
-
 
 **Outros**
 
