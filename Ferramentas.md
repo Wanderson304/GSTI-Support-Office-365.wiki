@@ -33,3 +33,6 @@
 [Serie sobre DMARC Policy to Reject or Quarantine](https://www.valimail.com/email-security-best-practices/how-to-configure-dmarc-policy-to-reject-or-quarantine/#:~:text=The%20warning%20%E2%80%9CDMARC%20quarantine%20reject,or%20reject%20non%2Dcompliant%20mail.) <br>
 [How do I fix “DMARC Policy is Not Enabled” in 2024?](https://powerdmarc.com/dmarc-policy-not-enabled/) <br>
 [Tutorial: implementação recomendada do DMARC](https://support.google.com/a/answer/10032473?hl=pt-BR) <br>
+
+[Como configurar DMARC no Exchange Online - parte 1](https://www.youtube.com/watch?v=x9Numy2fhWA) <br>
+[Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=mDtOeitQogk) <br>
