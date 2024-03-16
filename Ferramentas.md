@@ -4,6 +4,8 @@
 - [MXtoolbox](https://mxtoolbox.com/) - Varias ferramentas de troubleshooting de e-mail <br>
 - [Site24x7](https://www.site24x7.com/pt/tools/) - Varias ferramentas de troubleshooting de e-mail<br>
 - [Office OffCAT](https://support.microsoft.com/en-us/topic/office-configuration-analyzer-tool-offcat-information-ec1144cc-64b2-cd0f-b20e-0a27a64a7214)  - Varias ferramentas de troubleshooting de e-mail<br>
+- [RCA - Testconnectivity Microsoft](https://testconnectivity.microsoft.com/tests/o365) - Ferramentas Microsoft de teste de conexão e caixa de e-mails<br>
+
 - [Ferramentas de deploy e troubleshooting](https://www.youtube.com/watch?v=YXsz4tpCJYs&list=PL-RFNleZtgSDLILPJGccVva3gbY3kE7Mp&index=8) <br>
 - [ldFix](https://jadsonalves.com.br/como-configurar-o-ldfix-directory-synchronization-error-remediation-tool/) <br>
 - [Azure Websites](https://mha.azurewebsites.net/) - Analisar cabeçalho de e-mail<br>
@@ -19,7 +21,7 @@
 - [Teste SMTP via telnet I](https://belsininformatica.com.br/servicos/visita-tecnica/) <br>
 - [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
 - [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
-- [RCA - Testconnectivity Microsoft](https://testconnectivity.microsoft.com/tests/o365) - Ferramentas Microsoft de teste de conexão e caixa de e-mails<br>
+
 - [Automatizar assinaturas](https://hands4it.com.br/assinaturas/) 
 - [SCANPST.EXE](https://www.youtube.com/watch?v=HJGggNURDyA) - Reparo de arquivo de e-mail do Outlook 
 - [Outras ferramentas de DNS, dominio e E-mails](https://cybersecuritynews.com/smtp-test-tools/?fbclid=IwAR0AMCNo2PcnslY60Fbr667e84lNz9s2cOkzgMK3W0hCdK6U9oxxpNFPCNk) - [[TOP]]
