@@ -19,7 +19,7 @@
 - [Teste SMTP via telnet I](https://belsininformatica.com.br/servicos/visita-tecnica/) <br>
 - [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
 - [Teste SMTP via telnet II](https://ajuda.locaweb.com.br/wiki/teste-de-envio-e-recebimento-via-telnet/) <br>
-- [Testconnectivity Microsoft](https://testconnectivity.microsoft.com/tests/o365) - Ferramentas Microsoft de teste de conexão e caixa de e-mails<br>
+- [RCA - Testconnectivity Microsoft](https://testconnectivity.microsoft.com/tests/o365) - Ferramentas Microsoft de teste de conexão e caixa de e-mails<br>
 - [Automatizar assinaturas](https://hands4it.com.br/assinaturas/) 
 - [SCANPST.EXE](https://www.youtube.com/watch?v=HJGggNURDyA) - Reparo de arquivo de e-mail do Outlook 
 - [Outras ferramentas de DNS, dominio e E-mails](https://cybersecuritynews.com/smtp-test-tools/?fbclid=IwAR0AMCNo2PcnslY60Fbr667e84lNz9s2cOkzgMK3W0hCdK6U9oxxpNFPCNk) - [[TOP]]
