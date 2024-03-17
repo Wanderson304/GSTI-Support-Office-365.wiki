@@ -31,6 +31,7 @@
 
 **Outros**
 
+[Microsoft SaRA Tool Hacks: Streamlining Microsoft Apps Issue Diagnostics](https://www.youtube.com/watch?v=oQWMYg98TQo&list=PL5oyXP-xEiGBk3nUhPoC6rxet9v1lrDFR) <br>
 [Use DMARC to validate email](https://learn.microsoft.com/en-us/microsoft-365/security/office-365-security/email-authentication-dmarc-configure?view=o365-worldwide) <br>
 [Serie sobre DMARC Policy to Reject or Quarantine](https://www.valimail.com/email-security-best-practices/how-to-configure-dmarc-policy-to-reject-or-quarantine/#:~:text=The%20warning%20%E2%80%9CDMARC%20quarantine%20reject,or%20reject%20non%2Dcompliant%20mail.) <br>
 [How do I fix “DMARC Policy is Not Enabled” in 2024?](https://powerdmarc.com/dmarc-policy-not-enabled/) <br>
