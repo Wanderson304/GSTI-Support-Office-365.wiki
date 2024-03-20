@@ -37,3 +37,13 @@
 [Jornada LGPD Microsoft](https://microsoftclub.club.hotmart.com/lesson/1461bELoOd/jornada-lgpd-microsoft) <br>
 [Gerenciamento e Proteção de Dados Sensíveis com o Microsoft 365 Enterprise!](https://www.youtube.com/watch?v=EAuIXGhBYdY) <br>
 [Office 365, Produtividade e LGPD](https://www.youtube.com/watch?v=KI4Tp8q9zSI) <br>
+
+**Microsoft Defender para Office 365**
+
+[Doc Microsoft Defender para Office 365](https://learn.microsoft.com/pt-BR/microsoft-365/security/office-365-security/?view=o365-worldwide) <br>
+[Learn Microsoft 365 Defender](https://learn.microsoft.com/pt-br/training/m365/defender) <br>
+
+[Microsoft Defender for Endpoint](https://www.youtube.com/watch?v=var9zniqcak&list=PL68y40sHFIkZ6-Dbzrd33dtHxPDXxPewO) <br>
+[Microsoft Defender for Endpoint Como criar nosso Assessment?](https://www.youtube.com/watch?v=ipfP0g71tKw) <br>
+[Webinar - Mais que um antivírus: Descubra o poder do Microsoft Defender para sua empresa](https://www.youtube.com/watch?v=L0leGpkYCqc) <br> 
+[Torne-se um Microsoft Defender para Office 365 Ninja! ](https://techcommunity.microsoft.com/t5/microsoft-defender-for-office/become-a-microsoft-defender-for-office-365-ninja-june-2022/ba-p/2187392) <br>
