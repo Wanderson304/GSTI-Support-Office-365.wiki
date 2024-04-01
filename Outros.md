@@ -8,3 +8,4 @@
 [Solução de problema - Pratica 2](https://expert365.com.br/obrigado-resolucao-problema-ambiente-hibrido/?src=resolucao-problema-ambiente-hibrido) <br>
 [**[Termo contrato de serviço conta MIcrosoft]**](https://www.microsoft.com/pt-br/servicesagreement/) <br>
 [How to remove “Add shortcut to OneDrive” in SharePoint Online?](https://www.sharepointdiary.com/2021/05/how-to-remove-add-shortcut-to-onedrive-in-sharepoint-online.html) <br>
+[Find and export list of users with no Birthday set in Office 365 profile](https://manojviduranga.wordpress.com/2018/11/21/find-and-export-list-of-users-with-no-birthday-set-in-office-365-profile/) - [[TOP]]<br> 
