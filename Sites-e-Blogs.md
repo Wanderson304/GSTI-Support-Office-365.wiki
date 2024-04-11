@@ -14,3 +14,7 @@ Sites e Blogs
 [Sharepointmavem](https://sharepointmaven.com/category/sharepoint/) 
 [Andy Malone MVP](https://www.youtube.com/@AndyMaloneUK) <br>
 [John Savill's Technical Training](https://www.youtube.com/@NTFAQGuy) <br>
+
+**Empresas que fornecem de Serviços e Produtos**
+
+[Vai de Nuvem](https://vaidenuvem.com.br/) <br>
