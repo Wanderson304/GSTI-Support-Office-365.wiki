@@ -1,6 +1,7 @@
 
 Sites e Blogs
 
+[Reza Dorrani](https://www.youtube.com/@RezaDorrani) - SharePoint e Power Apps <br>
 [Comunidade Microsoft 365 Oficial](https://techcommunity.microsoft.com/t5/microsoft-365/ct-p/microsoft365) <br>
 [Knowledge](https://knowledge-junction.in/) - [[TOP]] <br>
 [O365info.com](https://o365info.com/change-microsoft-365-users-default-mfa-method/) - [[TOP]] <br>
