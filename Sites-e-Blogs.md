@@ -8,7 +8,7 @@ Sites e Blogs
 [Office365Concepts](https://www.youtube.com/@Office365Concepts) - Vários tutorias <br>
 [Office 365 Brasi](https://www.office365brasil.com.br/) <br>
 [Manageengine](https://www.manageengine.com/br/) <br>
-[DeLucaGiulian](https://www.youtube.com/@DeLucaGiulian) - [[Dicas e Customização]]<br>
+
 [Sites de treinamento Microsoft](https://docs.microsoft.com/pt-br/learn/m365/) <br>
 [Consultor Senior - Youtube](https://www.youtube.com/channel/UCJz97ko6LlQdzbxLRtL6zNA) - Muitas Dicas <br>
 [Ali Tajran](https://www.alitajran.com/change-users-upn-with-powershell/#:~:text=On%20the%20Active%20Directory%20Domains,The%20UPN%20is%20added%20successfully) - [[TOP]]<br>
