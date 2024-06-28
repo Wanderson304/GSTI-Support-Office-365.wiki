@@ -15,6 +15,7 @@
 
 **Outros**
 
+[Expostar lista de usuários que estão usando MFA](https://azuread.github.io/MSIdentityTools/commands/Export-MsIdAzureMfaReport/) - [[TOP]]<br> 
 [Central de Segurança do Microsoft 365](https://www.youtube.com/watch?app=desktop&v=J1ehxA4c6jE) <br>
 [Doc Rótulos de confidencialidade](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide) <br>
 [Use rótulos de confidencialidade para proteger o conteúdo do Microsoft Teams, grupos do Microsoft 365 e sites do SharePoint](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels-teams-groups-sites?view=o365-worldwide) <br>
