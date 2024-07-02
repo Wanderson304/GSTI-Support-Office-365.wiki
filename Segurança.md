@@ -50,3 +50,7 @@
 [Microsoft Defender for Endpoint Como criar nosso Assessment?](https://www.youtube.com/watch?v=ipfP0g71tKw) <br>
 [Webinar - Mais que um antivírus: Descubra o poder do Microsoft Defender para sua empresa](https://www.youtube.com/watch?v=L0leGpkYCqc) <br> 
 [Torne-se um Microsoft Defender para Office 365 Ninja! ](https://techcommunity.microsoft.com/t5/microsoft-defender-for-office/become-a-microsoft-defender-for-office-365-ninja-june-2022/ba-p/2187392) <br>
+
+**Auditória**
+
+[Habilitar o registro de auditoria unificado no Microsoft 365](https://learn.microsoft.com/pt-br/training/modules/configure-microsoft-365-experience/8-enable-unified-audit-logging) <br>
