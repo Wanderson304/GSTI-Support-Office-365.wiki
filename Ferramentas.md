@@ -1,6 +1,8 @@
 **Ferramentas**
 
 - [Test Connectivity - Microsoft](https://testconnectivity.microsoft.com/tests/exo) - Testar vários serviços do pacote Offcice 365 - [[TOP]]<br>
+- [Testar conta compromentida](https://admin.microsoft.com/AdminPortal/?searchSolutions=Diag%3A+Compromised+Account#/homepage) <br>
+
 - [admindroid](https://admindroid.com/getting-started-with-admindroid) - Relatórios do Office 365<br>
 - [MXtoolbox](https://mxtoolbox.com/) - Varias ferramentas de troubleshooting de e-mail <br>
 - [Site24x7](https://www.site24x7.com/pt/tools/) - Varias ferramentas de troubleshooting de e-mail<br>
