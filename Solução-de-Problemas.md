@@ -4,7 +4,7 @@
 [Solução de Problemas de Produtos do Office](https://docs.microsoft.com/pt-br/office/troubleshoot/client) <br>
 [Solução de problemas para administradores e profissionais de TI](https://docs.microsoft.com/pt-br/microsoftteams/troubleshoot/) <br>
 
-
+[Desbloquear usuario bloqueado por limite de conta ou suspeito](https://security.microsoft.com/restrictedentities?tid=0c5fc77d-291b-4afb-acba-ca256653997d) - [[Precisa logar como administrador]]<br>
 
 Dell Bacup Data Safe (Programa de restauaração para Windows 7)
 http://pt.community.dell.com/support-forums/software/f/37/t/30518
