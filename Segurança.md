@@ -15,6 +15,7 @@
 
 **Outros**
 
+[Disable Multi Factor in Office 365 / Desabilitar MFA no Microsoft 365](https://www.youtube.com/watch?v=VERYnR2vFoE)  - [[TOP]]<br>
 [Expostar lista de usuários que estão usando MFA](https://azuread.github.io/MSIdentityTools/commands/Export-MsIdAzureMfaReport/) - [[TOP]]<br> 
 [Central de Segurança do Microsoft 365](https://www.youtube.com/watch?app=desktop&v=J1ehxA4c6jE) <br>
 [Doc Rótulos de confidencialidade](https://docs.microsoft.com/pt-br/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide) <br>
