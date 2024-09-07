@@ -5,7 +5,7 @@
 [Doc Segurança no Office 365 - Técnica](https://learn.microsoft.com/pt-br/microsoft-365/security/microsoft-365-zero-trust?view=o365-worldwide) - [[MASTIGAR]]<br>
 [Doc Microsoft Defender para Office 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/?view=o365-worldwide) - [[MASTIGAR]]<br>
 
-Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/8.0-Microsoft-Purview) <br>
+Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 [Guia de operações de segurança Microsoft Defender para Office 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/mdo-sec-ops-guide?view=o365-worldwide) <br>
 [Doc Proteção anti-malware no EOP](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/anti-malware-protection-about?view=o365-worldwide) <br>
@@ -28,7 +28,7 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 [Implementa a retenção, a Descoberta eletrônica e a Conformidade de comunicações no Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/purview-implement-retention-ediscovery-communication-compliance/) <br>
 [Gerenciar ativos de dados no Catálogo de Dados do Microsoft Purview](https://learn.microsoft.com/pt-br/training/modules/manage-data-assets-in-microsoft-purview-data-catalog/) <br>
 
-Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
+Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 [SC-400: Implementar a Proteção de Informações no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/implement-information-protection/) <br>
 [SC-400: Implementar o gerenciamento de registros e do ciclo de vida de dados](https://learn.microsoft.com/pt-br/training/paths/implement-information-governance/) <br>
@@ -37,7 +37,7 @@ Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/
 [SC-400: Gerir o Insider e o Risco de Privacidade no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/m365-manage-insider-privacy-risk/) <br>
 [SC-400 - Information Protection and Compliance Administrator Associate](https://www.youtube.com/watch?v=7AAIsw0qKzk&list=PLLmKXx1axFMyH4gFSuiSa6FNc-n5-9_2A) <br>
 
-Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
+Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 **Outros**
 
