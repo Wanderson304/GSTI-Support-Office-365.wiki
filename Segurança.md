@@ -22,6 +22,7 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 [[Webinar] Políticas de Segurança da Informação com Microsoft 365](https://www.youtube.com/watch?v=Qu0lxDK5ziA) - ...<br>
 [WEBINAR: Segurança para usuários com Microsoft 365](https://www.youtube.com/watch?v=8P4KxTR1GZw&t=37s) <br>
 [Round Table Microsoft 365 - Segurança e identidade - recursos do M365 Business Premium](https://www.youtube.com/watch?v=kD7DhYffUwY) <br>
+[Microsoft Security, Compliance, and Identity Fundamentals: descrever os recursos das soluções de conformidade da Microsoft](https://learn.microsoft.com/pt-br/training/paths/describe-capabilities-of-microsoft-compliance-solutions/) <br>
 
 **Outros**
 
