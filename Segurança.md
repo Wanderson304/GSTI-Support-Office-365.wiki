@@ -17,7 +17,7 @@
 
 **Treinamentos**
 
-[[Webinar] Políticas de Segurança da Informação com Microsoft 365](https://www.youtube.com/watch?v=Qu0lxDK5ziA) <br>
+[[Webinar] Políticas de Segurança da Informação com Microsoft 365](https://www.youtube.com/watch?v=Qu0lxDK5ziA) - ...<br>
 [WEBINAR: Segurança para usuários com Microsoft 365](https://www.youtube.com/watch?v=8P4KxTR1GZw&t=37s) <br>
 [Round Table Microsoft 365 - Segurança e identidade - recursos do M365 Business Premium](https://www.youtube.com/watch?v=kD7DhYffUwY) <br>
 
