@@ -24,6 +24,21 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 [Round Table Microsoft 365 - Segurança e identidade - recursos do M365 Business Premium](https://www.youtube.com/watch?v=kD7DhYffUwY) <br>
 [Microsoft Security, Compliance, and Identity Fundamentals: descrever os recursos das soluções de conformidade da Microsoft](https://learn.microsoft.com/pt-br/training/paths/describe-capabilities-of-microsoft-compliance-solutions/) <br>
 
+[SC-200: Reduzir as ameaças usando o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/sc-200-mitigate-threats-using-microsoft-purview/) <br>
+[Implementa a retenção, a Descoberta eletrônica e a Conformidade de comunicações no Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/purview-implement-retention-ediscovery-communication-compliance/) <br>
+[Gerenciar ativos de dados no Catálogo de Dados do Microsoft Purview](https://learn.microsoft.com/pt-br/training/modules/manage-data-assets-in-microsoft-purview-data-catalog/) <br>
+
+Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
+
+[SC-400: Implementar a Proteção de Informações no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/implement-information-protection/) <br>
+[SC-400: Implementar o gerenciamento de registros e do ciclo de vida de dados](https://learn.microsoft.com/pt-br/training/paths/implement-information-governance/) <br>
+[Implementar a proteção de informações e a prevenção de perda de dados com o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/purview-implement-information-protection-data-loss-prevention/) <br>
+[SC-400 - Monitorizar e investigar dados e atividades com o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/m365-monitor-investigate-activities-microsoft-purview/) <br>
+[SC-400: Gerir o Insider e o Risco de Privacidade no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/m365-manage-insider-privacy-risk/) <br>
+[SC-400 - Information Protection and Compliance Administrator Associate](https://www.youtube.com/watch?v=7AAIsw0qKzk&list=PLLmKXx1axFMyH4gFSuiSa6FNc-n5-9_2A) <br>
+
+Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/Azure-Seguranca/wiki/5.0---Certifica%C3%A7%C3%A3o) <br>
+
 **Outros**
 
 [Disable Multi Factor in Office 365 / Desabilitar MFA no Microsoft 365](https://www.youtube.com/watch?v=VERYnR2vFoE)  - [[TOP]]<br>
