@@ -15,6 +15,10 @@
 [Deep Dive Anti-Spam no Microsoft 365](https://www.youtube.com/watch?v=m5wiCboMG7o&t=2s) <br>
 [How you can Implement Zero trust Model in your org.| Microsoft Security](https://www.youtube.com/watch?v=dOVvsitdcjY&list=PLnofsbkCZrWnN96_-7YGLuiT4GtIJHlhi) <br>
 
+[]() <br>
+[]() <br>
+[]() <br>
+
 **Outros**
 
 [Disable Multi Factor in Office 365 / Desabilitar MFA no Microsoft 365](https://www.youtube.com/watch?v=VERYnR2vFoE)  - [[TOP]]<br>
