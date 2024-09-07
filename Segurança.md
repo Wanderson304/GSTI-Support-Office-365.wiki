@@ -1,8 +1,8 @@
 
 **Segurança**
 
-[Doc Segurança no Office 365 - Geral](https://docs.microsoft.com/pt-br/microsoft-365/security/?view=o365-worldwide) <br>
-[Doc Segurança no Office 365 - Técnica](https://learn.microsoft.com/pt-br/microsoft-365/security/microsoft-365-zero-trust?view=o365-worldwide) <br>
+[Doc Segurança no Office 365 - Geral](https://docs.microsoft.com/pt-br/microsoft-365/security/?view=o365-worldwide) - [[MASTIGAR]]<br>
+[Doc Segurança no Office 365 - Técnica](https://learn.microsoft.com/pt-br/microsoft-365/security/microsoft-365-zero-trust?view=o365-worldwide) - [[MASTIGAR]]<br>
 
 [Doc Microsoft Defender para Office 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/?view=o365-worldwide) <br>
 [Guia de operações de segurança Microsoft Defender para Office 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/mdo-sec-ops-guide?view=o365-worldwide) <br>
