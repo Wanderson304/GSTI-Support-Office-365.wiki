@@ -32,3 +32,4 @@
 [How to Install / Uninstall OneDrive in Windows 10 with setup.exe ](https://www.top-password.com/blog/install-uninstall-onedrive-in-windows-10/) - [[ TOP ]]<br>
 [How to install or uninstall OneDrive with WinGet on Windows 11](https://pureinfotech.com/install-uninstall-onedrive-winget-command-windows-11-10/) <br>
 [Resetar OneDrive](https://support.microsoft.com/pt-br/office/redefinir-o-onedrive-34701e00-bf7b-42db-b960-84905399050c) <br>
+[Código de erro: 0x80070005](https://answers.microsoft.com/pt-br/windows/forum/windows_8-windows_store/c%C3%B3digo-de-erro-0x80070005/638ac423-788c-4da8-b740-93415167f477) <br>
