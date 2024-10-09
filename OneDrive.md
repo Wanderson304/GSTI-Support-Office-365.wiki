@@ -14,6 +14,7 @@
 [Página de Suporte Geral do OneDrive](https://support.microsoft.com/pt-br/onedrive?from=AnswersOneDrive) - [[TOP]] <br>
 [Ajuda do OneDrive - Suporte Geral](https://support.office.com/pt-br/article/Ajuda-do-OneDrive-5943c2b9-fafc-4cb4-95c0-9cc73fcabb30?ui=pt-BR&rs=pt-BR&ad=BR) <br>
 [Soluções alternativas para problemas recentes do OneDrive](https://support.microsoft.com/pt-br/office/corre%C3%A7%C3%B5es-ou-solu%C3%A7%C3%B5es-alternativas-para-problemas-recentes-do-onedrive-36110213-f3f6-490d-8cb7-3833539def0b?ui=pt-br&rs=pt-br&ad=br) <br>
+[Solução de Problemas do Microaoft OneDrive For Business](https://learn.microsoft.com/pt-br/sharepoint/troubleshoot/sync/sign-into-onedrive-error-0x8004def4) <br>
 [Status e rrro de sincronização](https://support.office.com/pt-br/article/Corrigir-problemas-de-sincroniza%C3%A7%C3%A3o-do-OneDrive-83ab0d8a-8400-45b0-8dcf-dc8aa8a6bcf8#win10) - [[TOP]]<br> 
 
 
