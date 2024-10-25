@@ -82,3 +82,7 @@ Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/
 **Auditória**
 
 [Habilitar o registro de auditoria unificado no Microsoft 365](https://learn.microsoft.com/pt-br/training/modules/configure-microsoft-365-experience/8-enable-unified-audit-logging) <br>
+
+![image](https://github.com/user-attachments/assets/f2b898de-7ee4-412b-a402-20b0331c8ca0)
+
+
