@@ -1,6 +1,6 @@
 **Ferramentas**
 
-- [Activedirectory PRO](activedirectorypro) - Painel e relatório do AD[[TOP]]<br>
+- [365 pro Toolkit PRO](activedirectorypro) - Painel e relatório do AD[[TOP]]<br>
 - [Test Connectivity - Microsoft](https://testconnectivity.microsoft.com/tests/exo) - Testar vários serviços do pacote Offcice 365 - [[TOP]]<br>
 - [Testar conta compromentida](https://admin.microsoft.com/AdminPortal/?searchSolutions=Diag%3A+Compromised+Account#/homepage) <br>
 
