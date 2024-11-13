@@ -1,6 +1,6 @@
 **Ferramentas**
 
-- [Admindroid](https://demo.admindroid.com/) - Painel avançado de relatórios [[TOP]]<br>
+- [Admindroid](https://admindroid.com/) - Painel avançado de relatórios [[TOP]] - [VEJA AQUI A DEMO](https://demo.admindroid.com/)<br>
 - [365 pro Toolkit PRO](activedirectorypro) - Painel e relatório do AD[[TOP]]<br>
 
 - [Test Connectivity - Microsoft](https://testconnectivity.microsoft.com/tests/exo) - Testar vários serviços do pacote Offcice 365 - [[TOP]]<br>
