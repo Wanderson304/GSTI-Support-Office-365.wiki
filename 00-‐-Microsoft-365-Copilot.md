@@ -22,6 +22,7 @@
 [Microsoft Certified: Azure AI Engineer Associate cursos dia 2](https://www.youtube.com/watch?v=VL7gg2GFF7Q) <br>
 [Microsoft Certified: Azure AI Engineer Associate cursos dia 3](https://www.youtube.com/watch?v=KEf3v3f_BRE) <br>
 [Como projetar e implementar uma solução de IA do Microsoft Azure](https://learn.microsoft.com/pt-br/training/courses/ai-102t00#course-syllabus) <br>
+[Microsoft Azure AI-102 - Simulado Completo 2024](https://www.udemy.com/course/ai-102-microsoft-azure-ai-engineer-associate-2024/?couponCode=24T3MT120924) <br>
 
 
 
