@@ -7,7 +7,7 @@
 
 Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/8.0-Microsoft-Purview) <br>
 
-[ScubaGear](https://github.com/cisagov/ScubaGear) - [[Ferramenta top de auditória]]<br>
+[ScubaGear](https://github.com/cisagov/ScubaGear) - [[Ferramenta de avaliação de segurança - TOP]]<br>
 
 [Guia de operações de segurança Microsoft Defender para Office 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/mdo-sec-ops-guide?view=o365-worldwide) <br>
 [Doc Proteção anti-malware no EOP](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/anti-malware-protection-about?view=o365-worldwide) <br>
