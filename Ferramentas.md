@@ -2,6 +2,7 @@
 
 - [Admindroid](https://admindroid.com/) - Painel avançado de relatórios [[TOP]] - [VEJA AQUI A DEMO](https://demo.admindroid.com/)<br>
 - [365 pro Toolkit PRO](activedirectorypro) - Painel e relatório do AD[[TOP]]<br>
+- [Offboarding with PowerShell](https://blog.admindroid.com/automate-microsoft-365-user-offboarding-with-powershell/) <br>
 
 - [Test Connectivity - Microsoft](https://testconnectivity.microsoft.com/tests/exo) - Testar vários serviços do pacote Offcice 365 - [[TOP]]<br>
 - [Testar conta compromentida](https://admin.microsoft.com/AdminPortal/?searchSolutions=Diag%3A+Compromised+Account#/homepage) <br>
