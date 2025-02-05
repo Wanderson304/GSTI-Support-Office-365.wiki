@@ -2,6 +2,8 @@
 
 [Doc Geral](https://learn.microsoft.com/pt-br/copilot/microsoft-365/) <br>
 [Doc Técnica](https://learn.microsoft.com/pt-br/copilot/microsoft-365/microsoft-365-copilot-overview) <br>
+[Doc Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/microsoft-copilot-studio/) <br>
+
 [Doc Implementar e Ativar Office 365](https://learn.microsoft.com/pt-br/copilot/microsoft-365/microsoft-365-copilot-setup?source=recommendations) <br>
 [Doc KIT de Implantação](https://adoption.microsoft.com/pt-br/copilot/success-kit/) - [[TOP]]<br>
 [Doc Biblioteca de cenários Microsoft Copilot](https://adoption.microsoft.com/pt-br/copilot-scenario-library/) - [[TOP]]<br>
