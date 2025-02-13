@@ -55,6 +55,7 @@ Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/
 [**3 três métodos de ativar a autenticação multifator (MFA) para os usuários do Azure Active Directory**](https://www.youtube.com/watch?v=dSfO2AtnWQ4) <br>
 [Export Office 365 users MFA status with PowerShell](https://www.alitajran.com/export-office-365-users-mfa-status-with-powershell/) - [[TOP]]<br>
 [Como alterar o método MFA padrão dos usuários do Microsoft 365 para usar App e extrair lista de quem, está usando MFA](https://o365info.com/change-microsoft-365-users-default-mfa-method/) - [[TOP]] <br>
+[Zero Trust Assessment?](https://microsoft.github.io/zerotrustassessment/docs/app-permissions) - [[Avaliação de segurança de ponta a ponta do Tenant Azure e Office 365]] <br>
 
 **LGPD Office 365**
 
