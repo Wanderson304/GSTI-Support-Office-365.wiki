@@ -1,5 +1,7 @@
 **Ferramentas**
 
+
+- [Zero Trust Assessment?](https://microsoft.github.io/zerotrustassessment/docs/app-permissions) - [[Avaliação de segurança de ponta a ponta do Tenant Azure e Office 365]] <br>
 - [Admindroid](https://admindroid.com/) - Painel avançado de relatórios [[TOP]] - [VEJA AQUI A DEMO](https://demo.admindroid.com/)<br>
 - [365 pro Toolkit PRO](activedirectorypro) - Painel e relatório do AD[[TOP]]<br>
 - [Offboarding with PowerShell](https://blog.admindroid.com/automate-microsoft-365-user-offboarding-with-powershell/) - [[Remoção de Acesso]]<br>
