@@ -2,6 +2,8 @@
 
 [Guia de Sobrevivência](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/12414.sharepoint-2013-guia-de-sobrevivencia.aspx) <br>
 [Documentação Office 365](https://docs.microsoft.com/pt-br/office365/) <br>
+[Limite e descrição de serviços do Office 365](https://learn.microsoft.com/pt-br/office365/servicedescriptions/office-365-service-descriptions-technet-library) - [[Sempre veja isso antes de implantar]]<br>
+
 [Microsoft 365 for Enterprise](https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-overview?view=o365-worldwide) <br>
 [Comunidade do Office para Empresas](https://techcommunity.microsoft.com/t5/office-365/ct-p/Office365) <br>
 [Centro de ajuda da administração do Office 365](https://docs.microsoft.com/pt-br/office365/admin/admin-home?view=o365-worldwide) <br>
