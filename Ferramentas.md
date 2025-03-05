@@ -47,6 +47,7 @@
 [How do I fix “DMARC Policy is Not Enabled” in 2024?](https://powerdmarc.com/dmarc-policy-not-enabled/) <br>
 [Tutorial: implementação recomendada do DMARC](https://support.google.com/a/answer/10032473?hl=pt-BR) <br>
 [Atualizar chaves DKIM de 1024 bits para chaves de 2048 bits no Microsoft 365](https://www.alitajran.com/upgrade-dkim-1024-bit-keys-to-2048-bit-keys/) - [[TOP]] <br>
+[Como atualizar chave DKIM de 1024 para 2048 no Exchange Online](https://www.linkedin.com/pulse/como-atualizar-chave-dkim-de-1024-para-2048-exchange-online-bechara-katdf/?trackingId=O7TdX%2FJI9tbSziCmQiTXDg%3D%3D) - [[TOP]] <br>
 
 [Como configurar DMARC no Exchange Online - parte 1](https://www.youtube.com/watch?v=x9Numy2fhWA) <br>
 [Como configurar DMARC no Exchange Online - parte 2](https://www.youtube.com/watch?v=mDtOeitQogk) <br>
