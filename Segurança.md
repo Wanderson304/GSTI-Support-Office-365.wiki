@@ -56,6 +56,7 @@ Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/
 [Export Office 365 users MFA status with PowerShell](https://www.alitajran.com/export-office-365-users-mfa-status-with-powershell/) - [[TOP]]<br>
 [Como alterar o método MFA padrão dos usuários do Microsoft 365 para usar App e extrair lista de quem, está usando MFA](https://o365info.com/change-microsoft-365-users-default-mfa-method/) - [[TOP]] <br>
 [Zero Trust Assessment?](https://microsoft.github.io/zerotrustassessment/docs/app-permissions) - [[Avaliação de segurança de ponta a ponta do Tenant Azure e Office 365]] <br>
+[Microsoft Authenticator agora suporta Passkeys: Como ativar e testa](https://www.azuretechinsights.com.br/2025/03/microsoft-authenticator-agora-suporta.html) <br>
 
 **LGPD Office 365**
 
