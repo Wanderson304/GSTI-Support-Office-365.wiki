@@ -70,7 +70,7 @@ Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/
 [Gerenciamento e Proteção de Dados Sensíveis com o Microsoft 365 Enterprise!](https://www.youtube.com/watch?v=EAuIXGhBYdY) <br>
 [Office 365, Produtividade e LGPD](https://www.youtube.com/watch?v=KI4Tp8q9zSI) <br>
 
-**Microsoft Defender para Office 365**
+**Microsoft Defender para Office 365** - [[Foco]] <br>
 
 [Doc Microsoft Defender para Office 365](https://learn.microsoft.com/pt-BR/microsoft-365/security/office-365-security/?view=o365-worldwide) <br>
 [Doc Microsoft Defender - Técnica](https://learn.microsoft.com/pt-br/defender-office-365/?view=o365-worldwide) <br>
