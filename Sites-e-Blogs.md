@@ -5,6 +5,7 @@ Sites e Blogs
 [Kavya - A (Blog)](https://blog.admindroid.com/) - Site top sobre gestão do Office 365<br>
 [o365 reports](https://o365reports.com/) - Vários relatórios do Office 365<br>
 [Office 365it Pros](https://office365itpros.com/welcome/) - [[TOP]]<br>
+[Denilson Marzi](https://www.youtube.com/@denilsonmarzi) - [[TOP]] <br>
 
 [Reza Dorrani](https://www.youtube.com/@RezaDorrani) - SharePoint e Power Apps <br>
 [Comunidade Microsoft 365 Oficial](https://techcommunity.microsoft.com/t5/microsoft-365/ct-p/microsoft365) <br>
