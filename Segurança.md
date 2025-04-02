@@ -1,4 +1,3 @@
-
 **Segurança**
 
 [Doc Segurança no Office 365 - Geral](https://docs.microsoft.com/pt-br/microsoft-365/security/?view=o365-worldwide) - [[MASTIGAR]]<br>
@@ -90,4 +89,10 @@ Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/
 ![image](https://github.com/user-attachments/assets/f2b898de-7ee4-412b-a402-20b0331c8ca0) <br>
 Créditos: [Softwaresul Tecnologia](https://www.youtube.com/watch?v=8P4KxTR1GZw&t=37s) <br>
 
+**Global Secure Access**
 
+[Doc Global Secure Access](https://azure.microsoft.com/pt-br/get-started/azure-portal/) <br>
+
+[O que é o Global Secure Access da Microsoft e os 4 critérios que sua organização precisa atender](https://rapidcircle.com/what-is-microsofts-global-secure-access/) <br>
+[Como Ativar o Global Secure Access, instalar o agente via Intune e criar um Conditional Access](https://www.youtube.com/watch?v=1DDl96LJBwU) <br>
+[Mastering Entra Private Access: Global Secure Access Enterprise Applications](https://www.youtube.com/watch?v=tVDQBittI0g) <br>
