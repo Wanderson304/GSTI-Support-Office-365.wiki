@@ -96,3 +96,4 @@ Créditos: [Softwaresul Tecnologia](https://www.youtube.com/watch?v=8P4KxTR1GZw&
 [O que é o Global Secure Access da Microsoft e os 4 critérios que sua organização precisa atender](https://rapidcircle.com/what-is-microsofts-global-secure-access/) <br>
 [Como Ativar o Global Secure Access, instalar o agente via Intune e criar um Conditional Access](https://www.youtube.com/watch?v=1DDl96LJBwU) <br>
 [Mastering Entra Private Access: Global Secure Access Enterprise Applications](https://www.youtube.com/watch?v=tVDQBittI0g) <br>
+[Mastering Microsoft Entra Private Access: Step-by-Step Deployment Guide](https://www.youtube.com/watch?v=MtCLVpLEzv8) <br>
