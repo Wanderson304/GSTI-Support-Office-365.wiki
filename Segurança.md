@@ -28,7 +28,7 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 [SC-200: Reduzir as ameaças usando o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/sc-200-mitigate-threats-using-microsoft-purview/) <br>
 [Implementa a retenção, a Descoberta eletrônica e a Conformidade de comunicações no Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/purview-implement-retention-ediscovery-communication-compliance/) <br>
 [Gerenciar ativos de dados no Catálogo de Dados do Microsoft Purview](https://learn.microsoft.com/pt-br/training/modules/manage-data-assets-in-microsoft-purview-data-catalog/) <br>
-[ESPECIALISTA EM MICROSOFT DEFENDER PARA OFFICE 365](https://pay.hotmart.com/A97969107G?off=g22d3tl3&checkoutMode=10&bid=1743627367520) <br>
+[ESPECIALISTA EM MICROSOFT DEFENDER PARA OFFICE 365](https://pay.hotmart.com/A97969107G?off=g22d3tl3&checkoutMode=10&bid=1743627367520) - [[Maratonar]] <br>
 
 Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
