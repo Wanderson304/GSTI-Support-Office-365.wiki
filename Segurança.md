@@ -41,13 +41,6 @@ Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/
 
 Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
-**Revisão de Acessos**
-
-[Doc Geral](https://learn.microsoft.com/pt-br/entra/id-governance/create-access-review) <br>
-[Gerenciar o acesso do convidado com revisões de acesso](https://learn.microsoft.com/pt-br/entra/id-governance/manage-guest-access-with-access-reviews) <br>
-
-[Como Realizar Revisões de Acesso com Eficiência no Microsoft Azure](https://www.youtube.com/watch?v=XM5rTX0BD4Q&t=10s) <br>
-
 **Outros**
 
 [Disable Multi Factor in Office 365 / Desabilitar MFA no Microsoft 365](https://www.youtube.com/watch?v=VERYnR2vFoE)  - [[TOP]]<br>
