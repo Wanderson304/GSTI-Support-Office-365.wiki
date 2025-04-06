@@ -41,6 +41,11 @@ Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/
 
 Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
+**Checklist de Segurança**
+
+- Sempre veja as recomendações do Microsoft Secure Score
+- Sempre ajustar  o SharePoint | Configurações iniciais.
+
 **Outros**
 
 [Disable Multi Factor in Office 365 / Desabilitar MFA no Microsoft 365](https://www.youtube.com/watch?v=VERYnR2vFoE)  - [[TOP]]<br>
