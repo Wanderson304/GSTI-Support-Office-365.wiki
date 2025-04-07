@@ -43,7 +43,7 @@ Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/
 
 **Checklist de Segurança**
 
-- Sempre veja as recomendações do Microsoft Secure Score
+- Sempre veja as recomendações do Microsoft Secure Score - [Portal](https://security.microsoft.com/securescore?actionId=mdo_safeattachments&viewid=actions&tid=60daec55-2c6f-41a7-8d3f-e7cc4d9daf26) <br>
 - Sempre ajustar  o SharePoint | Configurações iniciais.
 
 **Outros**
