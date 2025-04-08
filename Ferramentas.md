@@ -38,7 +38,7 @@
 - [Outlook Transfer](https://www.outlooktransfer.com/) - [[ TOP ]]<br>
 - [Teste de caixa de correio](https://aka.ms/PillarArchiveMailbox) - Precisar logar para usar o serviço (Ver limite de tamanho de caixa de correio) <br>
 - [SELETOR DE PLANOS OFFICE 365](https://go.microsoft.com/fwlink/p/?linkid=2224175) <br>
-- [Fiddler](https://www.telerik.com/fiddler) - Solução de problemas do SharePoint Online<br>
+- [Fiddler Classic](https://www.telerik.com/fiddler) - Solução de problemas do SharePoint Online<br>
 
 **Outros**
 
