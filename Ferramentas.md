@@ -1,6 +1,5 @@
 **Ferramentas**
 
-
 - [microsoft365dsc Tool](https://blog.admindroid.com/use-microsoft365dsc-to-compare-microsoft-365-settings/) - Comprar dois Tenants <br>
 - [Zero Trust Assessment?](https://microsoft.github.io/zerotrustassessment/docs/app-permissions) - [[Avaliação de segurança de ponta a ponta do Tenant Azure e Office 365]] <br>
 - [Admindroid](https://admindroid.com/) - Painel avançado de relatórios [[TOP]] - [VEJA AQUI A DEMO](https://demo.admindroid.com/)<br>
@@ -39,6 +38,7 @@
 - [Outlook Transfer](https://www.outlooktransfer.com/) - [[ TOP ]]<br>
 - [Teste de caixa de correio](https://aka.ms/PillarArchiveMailbox) - Precisar logar para usar o serviço (Ver limite de tamanho de caixa de correio) <br>
 - [SELETOR DE PLANOS OFFICE 365](https://go.microsoft.com/fwlink/p/?linkid=2224175) <br>
+- [Fiddler](https://www.telerik.com/fiddler) - Solução de problemas do SharePoint Online<br>
 
 **Outros**
 
