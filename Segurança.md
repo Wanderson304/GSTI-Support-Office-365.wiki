@@ -30,17 +30,6 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 
 Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
-**Proteção de Informações no Microsoft 365**
-
-[SC-400: Implementar a Proteção de Informações no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/implement-information-protection/) <br>
-[SC-400: Implementar o gerenciamento de registros e do ciclo de vida de dados](https://learn.microsoft.com/pt-br/training/paths/implement-information-governance/) <br>
-[Implementar a proteção de informações e a prevenção de perda de dados com o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/purview-implement-information-protection-data-loss-prevention/) <br>
-[SC-400 - Monitorizar e investigar dados e atividades com o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/m365-monitor-investigate-activities-microsoft-purview/) <br>
-[SC-400: Gerir o Insider e o Risco de Privacidade no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/m365-manage-insider-privacy-risk/) <br>
-[SC-400 - Information Protection and Compliance Administrator Associate](https://www.youtube.com/watch?v=7AAIsw0qKzk&list=PLLmKXx1axFMyH4gFSuiSa6FNc-n5-9_2A) <br>
-
-Siga Para  [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/8.0-Microsoft-Purview) <br>
-
 **Checklist de Segurança**
 
 - Sempre veja as recomendações do Microsoft Secure Score - [Portal](https://security.microsoft.com/securescore?actionId=mdo_safeattachments&viewid=actions&tid=60daec55-2c6f-41a7-8d3f-e7cc4d9daf26) <br>
