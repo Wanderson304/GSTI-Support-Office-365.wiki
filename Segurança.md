@@ -28,7 +28,7 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 [Live Security 360: Construindo sua Carreira em Microsoft Security](https://www.youtube.com/watch?v=cvHuYC8dMCQ) <br>
 [ESPECIALISTA EM MICROSOFT DEFENDER PARA OFFICE 365](https://pay.hotmart.com/A97969107G?off=g22d3tl3&checkoutMode=10&bid=1743627367520) - [[Maratonar]] <br>
 
-Siga para o roteiro de [Certificações SC-200](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
+Ajuste a Rota, continue estudando segurança do Office 365
 
 **Checklist de Segurança**
 
