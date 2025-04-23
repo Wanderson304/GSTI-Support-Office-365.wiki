@@ -6,6 +6,7 @@
 - [365 pro Toolkit PRO](activedirectorypro) - Painel e relatório do AD[[TOP]]<br>
 - [Offboarding with PowerShell](https://blog.admindroid.com/automate-microsoft-365-user-offboarding-with-powershell/) - [[Remoção de Acesso]]<br>
 - [Authentication methods report](https://ourcloudnetwork.com/create-a-free-interactive-entra-authentication-methods-report/) - [[Reporte de MFA - TOP]]<br>
+- [Monitor de licenças Office 365](https://www.powershellgallery.com/packages/Generate-M365LicenseAssignmentReport/2.5) - [[TOP]]<br>
 
 - [Test Connectivity - Microsoft](https://testconnectivity.microsoft.com/tests/exo) - Testar vários serviços do pacote Offcice 365 - [[TOP]]<br>
 - [Testar conta compromentida](https://admin.microsoft.com/AdminPortal/?searchSolutions=Diag%3A+Compromised+Account#/homepage) <br>
