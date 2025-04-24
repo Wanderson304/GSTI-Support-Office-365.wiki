@@ -28,6 +28,7 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 [Live Security 360: Construindo sua Carreira em Microsoft Security](https://www.youtube.com/watch?v=cvHuYC8dMCQ) <br>
 [Fortaleza Digital - Entra ID]() -  [[Já estar pago na Hotmart]]<br>
 [ESPECIALISTA EM MICROSOFT DEFENDER PARA OFFICE 365](https://pay.hotmart.com/A97969107G?off=g22d3tl3&checkoutMode=10&bid=1743627367520) - [[Maratonar]] <br>
+[Acesso Condicional do Microsoft Entra na Prática](https://hotmart.com/pt-br/marketplace/produtos/acesso-condicional-do-microsoft-entra-na-pratica/P99055129X) <br>
 
 
 Ajuste a Rota, continue estudando segurança do Office 365
