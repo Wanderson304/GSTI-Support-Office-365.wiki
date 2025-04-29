@@ -37,6 +37,7 @@ Ajuste a Rota, continue estudando segurança do Office 365
 
 - Sempre veja as recomendações do Microsoft Secure Score - [Portal](https://security.microsoft.com/securescore?actionId=mdo_safeattachments&viewid=actions&tid=60daec55-2c6f-41a7-8d3f-e7cc4d9daf26) <br>
 - Sempre ajustar  o SharePoint | Configurações iniciais.
+- Checklist marodo do ninja bruno feliciano | [Veja AQUI](https://www.linkedin.com/pulse/hardening-microsoft-365-bruno-feliciano-ozpqf/) <br>
 
 **Outros**
 
