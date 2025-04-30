@@ -1,6 +1,7 @@
 
 **Solução de Problemas**
 
+[Solução de problemas de administração do Office 365](https://docs.microsoft.com/pt-br/office365/troubleshoot/o365-admin-welcome) <br>
 [Solução de Problemas de Produtos do Office](https://docs.microsoft.com/pt-br/office/troubleshoot/client) <br>
 [Solução de problemas para administradores e profissionais de TI](https://docs.microsoft.com/pt-br/microsoftteams/troubleshoot/) <br>
 [Base de conhecimento Easy365](https://www.easy365manager.com/docs-category/how-to/) <br>
