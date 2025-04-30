@@ -3,6 +3,7 @@
 
 [Solução de Problemas de Produtos do Office](https://docs.microsoft.com/pt-br/office/troubleshoot/client) <br>
 [Solução de problemas para administradores e profissionais de TI](https://docs.microsoft.com/pt-br/microsoftteams/troubleshoot/) <br>
+[Base de conhecimento Easy365](https://www.easy365manager.com/docs-category/how-to/) <br>
 
 [Desbloquear usuário bloqueado por limite de conta ou suspeito](https://security.microsoft.com/restrictedentities?) - [[Precisa logar como administrador]]<br>
 
