@@ -44,10 +44,11 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 
 **Outros**
 
-[Criar copilotos com o Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/training/paths/work-power-virtual-agents/) <br>
+[Criar copilotos com o Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/training/paths/work-power-virtual-agents/) - [[TOP]]<br>
 [Microsoft 365 reports in the admin center – Microsoft 365 Copilot usage](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage?view=o365-worldwide) - [[TOP]] <br>
 [Suas opções de extensibilidade para o Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/decision-guide) <br>
-
+[Microsoft Graph connectors for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/overview-graph-connector) <br>
+[Copilot connectors and actions overview (preview)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/copilot-plugins-overview?context=%2Fmicrosoft-365-copilot%2Fextensibility%2Fcontext%3Fazure-portal%3Dtrue) <br>
 
 
 
