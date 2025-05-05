@@ -25,6 +25,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Copilot Pro o GPT-4 do ChatGPT Plus no Excel, PowerPoint etc](https://www.udemy.com/course/copilot-pro/?couponCode=PLOYALTY0923) <br>
 [Capacite sua força de trabalho com Casos de uso do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4004) <br>
 [Copilot Studio: Criando Agents de IA do Zero ao Avançado!](https://www.udemy.com/course/copilot-studio-criando-agents-de-ia-do-zero-ao-avancado/?referralCode=607E83BBEB95A18B734F&couponCode=2021PM25) <br>
+[Especialista em Habilitação de Usuário do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4007) <br>
 
 **Microsoft Certified: Azure AI Fundamentals - IA-900**
 
