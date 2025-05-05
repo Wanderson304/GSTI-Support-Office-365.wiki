@@ -41,6 +41,10 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Como projetar e implementar uma solução de IA do Microsoft Azure](https://learn.microsoft.com/pt-br/training/courses/ai-102t00#course-syllabus) <br>
 [Microsoft Azure AI-102 - Simulado Completo 2024](https://www.udemy.com/course/ai-102-microsoft-azure-ai-engineer-associate-2024/?couponCode=24T3MT120924) <br>
 
+**Outros**
+
+[Microsoft 365 reports in the admin center – Microsoft 365 Copilot usage](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage?view=o365-worldwide) - [[TOP]] <br>
+
 
 
 
