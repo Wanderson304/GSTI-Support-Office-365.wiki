@@ -44,6 +44,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 **Outros**
 
 [Microsoft 365 reports in the admin center – Microsoft 365 Copilot usage](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage?view=o365-worldwide) - [[TOP]] <br>
+[Suas opções de extensibilidade para o Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/decision-guide) <br>
 
 
 
