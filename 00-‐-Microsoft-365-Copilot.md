@@ -34,6 +34,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 
 [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/pt-br/training/courses/ai-900t00) <br>
 [AI-900 - Treinamento completo](https://www.youtube.com/watch?v=XEoOopJTyLI&list=PLf7uDG4xdAJ0zlvTq0Zvtg12MjB8oALpI) <br>
+[Maratona de Certificações Microsoft - Copilot e AI Services](https://www.youtube.com/watch?v=BoWzk7W3fZc) <br>
 [Simulado Certificação Azure AI 900 Português](https://www.udemy.com/course/certificacao-azure-ai-900/?couponCode=24T3MT120924) <br>
 [Simulado Prático AI-900 - Microsoft Azure AI Fundamentals](https://www.udemy.com/course/simulado-pratico-ai-900-microsoft-azure-ai-fundamentals/?couponCode=24T3MT120924) <br>
 
