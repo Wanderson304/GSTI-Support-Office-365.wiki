@@ -9,6 +9,7 @@
 - [Monitor de licenças Office 365](https://www.powershellgallery.com/packages/Generate-M365LicenseAssignmentReport/2.5) - [[TOP]]<br>
 
 - [Test Connectivity - Microsoft](https://testconnectivity.microsoft.com/tests/exo) - Testar vários serviços do pacote Offcice 365 - [[TOP]]<br>
+- [Connectivity Office ](https://connectivity.office.com/) - Testar rede local para qualidade do Teams - [[TOP]] <br>
 - [Testar conta compromentida](https://admin.microsoft.com/AdminPortal/?searchSolutions=Diag%3A+Compromised+Account#/homepage) <br>
 
 - [admindroid](https://admindroid.com/getting-started-with-admindroid) - Relatórios do Office 365<br>
