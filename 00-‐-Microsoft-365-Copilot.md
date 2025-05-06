@@ -16,6 +16,8 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Doc Implementar e Ativar Office 365](https://learn.microsoft.com/pt-br/copilot/microsoft-365/microsoft-365-copilot-setup?source=recommendations) <br>
 [Doc KIT de Implantação](https://adoption.microsoft.com/pt-br/copilot/success-kit/) - [[TOP]]<br>
 [Doc Biblioteca de cenários Microsoft Copilot](https://adoption.microsoft.com/pt-br/copilot-scenario-library/) - [[TOP]]<br>
+[Doc Copilot Lab - Vários pronpts de exemplo](https://copilot.cloud.microsoft/en-US/prompts) - [[TOP]]<br>
+[Produto Microsoft Copilot Para trabalho](https://www.microsoft.com/pt-br/microsoft-365/copilot/copilot-for-work) - Agents porntos por seguimentos -  [[TOP]]<br>
 
 [Prepare sua organização para o Microsoft 365 Copilot](https://learn.microsoft.com/en-us/training/paths/prepare-your-organization-microsoft-365-copilot/) - ... <br>
 [Como preparar a sua organização para o Copilot para Microsoft 365](https://www.youtube.com/watch?v=dzS_SCpxgRI)  <br>
