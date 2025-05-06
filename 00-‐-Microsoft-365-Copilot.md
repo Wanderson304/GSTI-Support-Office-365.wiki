@@ -52,11 +52,3 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Suas opções de extensibilidade para o Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/decision-guide) <br>
 [Microsoft Graph connectors for Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/overview-graph-connector) <br>
 [Copilot connectors and actions overview (preview)](https://learn.microsoft.com/en-us/microsoft-copilot-studio/copilot-plugins-overview?context=%2Fmicrosoft-365-copilot%2Fextensibility%2Fcontext%3Fazure-portal%3Dtrue) <br>
-
-
-
-
-
-
-
-
