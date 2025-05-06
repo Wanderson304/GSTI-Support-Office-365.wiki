@@ -19,7 +19,6 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 
 [Doc Copilot Lab - Vários pronpts de exemplo](https://copilot.cloud.microsoft/en-US/prompts) - [[TOP]]<br>
 [Doc extensibilidade do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/microsoft-365-copilot/extensibility/) - Aumentar o poder da operação com Agents Personalizados [[TOP]]<br>
-
 [Produto Microsoft Copilot Para trabalho](https://www.microsoft.com/pt-br/microsoft-365/copilot/copilot-for-work) - Assinatura de Agentes prontos baseado por funções -  [[TOP]]<br>
 
 [Prepare sua organização para o Microsoft 365 Copilot](https://learn.microsoft.com/en-us/training/paths/prepare-your-organization-microsoft-365-copilot/) - [[Base]] - Módulo 02 - ... <br>
