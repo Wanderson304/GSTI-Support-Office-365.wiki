@@ -2,14 +2,14 @@
 
 - [microsoft365dsc Tool](https://blog.admindroid.com/use-microsoft365dsc-to-compare-microsoft-365-settings/) - Comprar dois Tenants <br>
 - [Zero Trust Assessment?](https://microsoft.github.io/zerotrustassessment/docs/app-permissions) - [[Avaliação de segurança de ponta a ponta do Tenant Azure e Office 365]] <br>
-- [Admindroid](https://admindroid.com/) - Painel avançado de relatórios [[TOP]] - [VEJA AQUI A DEMO](https://demo.admindroid.com/)<br>
-- [365 pro Toolkit PRO](activedirectorypro) - Painel e relatório do AD[[TOP]]<br>
+- [Admindroid](https://admindroid.com/) - Painel avançado de relatórios - [[TOP]] - [VEJA AQUI A DEMO](https://demo.admindroid.com/)<br>
+- [365 pro Toolkit PRO](activedirectorypro) - Painel e relatório do AD - [[TOP]]<br>
 - [Offboarding with PowerShell](https://blog.admindroid.com/automate-microsoft-365-user-offboarding-with-powershell/) - [[Remoção de Acesso]]<br>
 - [Authentication methods report](https://ourcloudnetwork.com/create-a-free-interactive-entra-authentication-methods-report/) - [[Reporte de MFA - TOP]]<br>
 - [Monitor de licenças Office 365](https://www.powershellgallery.com/packages/Generate-M365LicenseAssignmentReport/2.5) - [[TOP]]<br>
 
 - [Test Connectivity - Microsoft](https://testconnectivity.microsoft.com/tests/exo) - Testar vários serviços do pacote Offcice 365 - [[TOP]]<br>
-- [Connectivity Office ](https://connectivity.office.com/) - Testar rede local para qualidade do Teams - [[TOP]] <br>
+- [Connectivity Office ](https://connectivity.office.com/) - Testar rede local para qualidade do Teams e exibe rottas até o servidor mais proximo - [[TOP]] <br>
 - [Testar conta compromentida](https://admin.microsoft.com/AdminPortal/?searchSolutions=Diag%3A+Compromised+Account#/homepage) <br>
 
 - [admindroid](https://admindroid.com/getting-started-with-admindroid) - Relatórios do Office 365<br>
