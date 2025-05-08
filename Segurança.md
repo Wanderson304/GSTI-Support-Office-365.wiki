@@ -25,7 +25,7 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 [Round Table Microsoft 365 - Segurança e identidade - recursos do M365 Business Premium](https://www.youtube.com/watch?v=kD7DhYffUwY) - OK<br>
 
 [SC-200: Reduzir as ameaças usando o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/sc-200-mitigate-threats-using-microsoft-purview/) - ... <br>
-[Live Security 360: Construindo sua Carreira em Microsoft Security](https://www.youtube.com/watch?v=cvHuYC8dMCQ) - 01:00:00 <br>
+[Live Security 360: Construindo sua Carreira em Microsoft Security](https://www.youtube.com/watch?v=cvHuYC8dMCQ) - 01:20:00 <br>
 [Fortaleza Digital - Entra ID]() -  [[Já estar pago na Hotmart]]<br>
 [ESPECIALISTA EM MICROSOFT DEFENDER PARA OFFICE 365](https://pay.hotmart.com/A97969107G?off=g22d3tl3&checkoutMode=10&bid=1743627367520) - [[Maratonar]] <br>
 [Acesso Condicional do Microsoft Entra na Prática](https://hotmart.com/pt-br/marketplace/produtos/acesso-condicional-do-microsoft-entra-na-pratica/P99055129X) <br>
