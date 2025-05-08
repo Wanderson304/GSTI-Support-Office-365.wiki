@@ -30,7 +30,6 @@ Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Off
 [ESPECIALISTA EM MICROSOFT DEFENDER PARA OFFICE 365](https://pay.hotmart.com/A97969107G?off=g22d3tl3&checkoutMode=10&bid=1743627367520) - [[Maratonar]] <br>
 [Acesso Condicional do Microsoft Entra na Prática](https://hotmart.com/pt-br/marketplace/produtos/acesso-condicional-do-microsoft-entra-na-pratica/P99055129X) <br>
 
-
 Ajuste a Rota, continue estudando segurança do Office 365
 
 **Checklist de Segurança**
@@ -39,6 +38,7 @@ Ajuste a Rota, continue estudando segurança do Office 365
 - Sempre ajustar  o SharePoint | Configurações iniciais.
 - Checklist maroto do ninja bruno feliciano | [Veja AQUI](https://www.linkedin.com/pulse/hardening-microsoft-365-bruno-feliciano-ozpqf/) <br>
 - Habilitar Auditoria no Office 365 [VEJA AQUI](https://learn.microsoft.com/pt-br/training/modules/configure-microsoft-365-experience/8-enable-unified-audit-logging) <br>
+- Desativar Compartilhamento Externo em 'Configurações da Organização' | [Veja AQUI](https://learn.microsoft.com/pt-br/training/modules/manage-access-for-external-users/06-manage-external-collaboration-microsoft-365) <br>
 
 **Outros**
 
