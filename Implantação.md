@@ -17,4 +17,4 @@
 **Outros**
 
 [Modelo - Custom install or change Microsoft Office with Office Deployment Tool](https://www.tenforums.com/tutorials/123233-custom-install-change-microsoft-office-office-deployment-tool.html) - [[2021]] <br>
-[Complete Guide on How to Use the Deployment Tool for Microsoft Office](https://www.trustedtechteam.com/blogs/office/office-deployment-tool-guide?srsltid=AfmBOoooa-co6c641X8xhIHPCdj6yDOhZBM6Gk8V1Wb6Vzu1LiYQYMKb) <br>
+[Complete Guide on How to Use the Deployment Tool for Microsoft Office](https://www.trustedtechteam.com/blogs/office/office-deployment-tool-guide?srsltid=AfmBOoooa-co6c641X8xhIHPCdj6yDOhZBM6Gk8V1Wb6Vzu1LiYQYMKb) - [[2024]] <br>
