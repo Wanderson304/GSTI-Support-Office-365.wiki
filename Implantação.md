@@ -5,8 +5,7 @@
 [Office ODT](https://docs.microsoft.com/pt-br/deployoffice/overview-office-deployment-tool) <br>
 [Apps Admin Center](https://config.office.com/) - [[ Portal de configuração de implantação do Office 365]] <br>
 
-**Outros**
-
+[Configuring the Microsoft 365 Apps Admin Center (I.T)](https://www.youtube.com/watch?v=XuciwXDi-1M) - [[TOP]] <br>
 [Ferramenta de implantação do Office 365](https://www.microsoft.com/en-us/download/details.aspx?id=49117) - [[TOP]]<br>
 [OFFICE DEPLOYMENT TOOL GUIDE](https://www.trustedtechteam.com/pages/office-deployment-tool-guide) <br>
 [Windows Server 2019 - Instalação do Office 365 via GPO](https://www.criandobits.com.br/windows_server/instalar-office365-via-gpo) <br>
@@ -14,4 +13,8 @@
 [Instalar Office mediante GPO](https://www.youtube.com/watch?v=W1dKwIvNbnI) <br>
 [How to install Office 2019 using ODT (Office Deployment Tool)](https://www.youtube.com/watch?v=_Tfs8tRLP1g) <br>
 [Deploy Office 2019 (for IT Pros) Office Deployment Tool || Install Office 2019 By CMD || XML File](https://www.youtube.com/watch?v=U_fYNeQNNn8) <br>
-[]() <br>
+
+**Outros**
+
+[???]() <br>
+[???]() <br>
