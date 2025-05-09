@@ -5,6 +5,7 @@
 [Doc Microsoft Defender para Office 365](https://learn.microsoft.com/pt-br/microsoft-365/security/office-365-security/?view=o365-worldwide) - [[MASTIGAR]]<br>
 
 Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/8.0-Microsoft-Purview) <br>
+Associado a [Ferramentas](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/Ferramentas) <br>
 
 [ScubaGear](https://github.com/cisagov/ScubaGear) - [[Ferramenta de avaliação de segurança - TOP]]<br>
 
