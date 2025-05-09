@@ -41,6 +41,7 @@ Ajuste a Rota, continue estudando segurança do Office 365
 - Habilitar Auditoria no Office 365 [VEJA AQUI](https://learn.microsoft.com/pt-br/training/modules/configure-microsoft-365-experience/8-enable-unified-audit-logging) <br>
 - Desativar Compartilhamento Externo em 'Configurações da Organização' | [Veja AQUI](https://learn.microsoft.com/pt-br/training/modules/manage-access-for-external-users/06-manage-external-collaboration-microsoft-365) <br>
 - Validar a configurações e Saúde do itens: SPF, DKIM e DMARC [Veja as ferramentas AQUI](https://github.com/Wanderson304/GSTI-Support-Office-365-Exchange-Online-/wiki/03-%E2%80%90-Seguran%C3%A7a-e-AntiSpan) <br>
+- Usar o Configuration analyzer para avaliar as politicas de e-mail recomendáveis - [Veja AQUI](https://security.microsoft.com/configurationAnalyzer?viewid=standardSetting&tid=60daec55-2c6f-41a7-8d3f-e7cc4d9daf26) <br>
 
 **Outros**
 
