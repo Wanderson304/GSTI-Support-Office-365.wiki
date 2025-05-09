@@ -7,7 +7,7 @@
 
 **Outros**
 
-[Ferramenta d implantação do Office 365](https://www.microsoft.com/en-us/download/details.aspx?id=49117) - [[TOP]]<br>
+[Ferramenta de implantação do Office 365](https://www.microsoft.com/en-us/download/details.aspx?id=49117) - [[TOP]]<br>
 [OFFICE DEPLOYMENT TOOL GUIDE](https://www.trustedtechteam.com/pages/office-deployment-tool-guide) <br>
 [Windows Server 2019 - Instalação do Office 365 via GPO](https://www.criandobits.com.br/windows_server/instalar-office365-via-gpo) <br>
 [Deploy Office Click-to-Run via GPO](https://www.youtube.com/watch?v=CusfxEjrVDQ]) <br>
