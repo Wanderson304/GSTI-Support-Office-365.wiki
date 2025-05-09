@@ -42,6 +42,7 @@ Ajuste a Rota, continue estudando segurança do Office 365
 - Desativar Compartilhamento Externo em 'Configurações da Organização' | [Veja AQUI](https://learn.microsoft.com/pt-br/training/modules/manage-access-for-external-users/06-manage-external-collaboration-microsoft-365) <br>
 - Validar a configurações e Saúde do itens: SPF, DKIM e DMARC [Veja as ferramentas AQUI](https://github.com/Wanderson304/GSTI-Support-Office-365-Exchange-Online-/wiki/03-%E2%80%90-Seguran%C3%A7a-e-AntiSpan) <br>
 - Usar o Configuration analyzer para avaliar as politicas de e-mail recomendáveis - [Veja AQUI](https://security.microsoft.com/configurationAnalyzer?viewid=standardSetting&tid=60daec55-2c6f-41a7-8d3f-e7cc4d9daf26) <br>
+- Ativar Standard Preset Security Policy no Defender for MS365 - [Veja AQUI](https://www.linkedin.com/posts/wanderson-silva-ele-dele-995154105_ativar-standard-preset-security-policy-para-activity-7326713389726982144-qfd1?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) <br>
 
 **Outros**
 
