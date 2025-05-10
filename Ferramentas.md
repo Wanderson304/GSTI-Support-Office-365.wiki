@@ -19,7 +19,7 @@
 - [RCA - Testconnectivity Microsoft](https://testconnectivity.microsoft.com/tests/o365) - Ferramentas Microsoft de teste de conexão e caixa de e-mails<br>
 
 - [Ferramentas de deploy e troubleshooting](https://www.youtube.com/watch?v=YXsz4tpCJYs&list=PL-RFNleZtgSDLILPJGccVva3gbY3kE7Mp&index=8) <br>
-- [ldFix](https://jadsonalves.com.br/como-configurar-o-ldfix-directory-synchronization-error-remediation-tool/) <br>
+- [ldFix](https://jadsonalves.com.br/como-configurar-o-ldfix-directory-synchronization-error-remediation-tool/) - Usada para resolver problemas de integração local e entra ID<br>
 - [Azure Websites](https://mha.azurewebsites.net/) - Analisar cabeçalho de e-mail<br>
 - [Powerdmarc](https://powerdmarc.com/pt/dkim-record-lookup/) - Consultar propagação [[ DKIM ]]<br>
 - [MXtoolbox DMARC](https://mxtoolbox.com/dmarc.aspx) - Consultar propagação [[ DMARC]] - [Politicas](https://support.google.com/a/answer/10032473?hl=pt-BR)<br>
