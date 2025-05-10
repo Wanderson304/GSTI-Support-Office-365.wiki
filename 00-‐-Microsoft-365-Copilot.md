@@ -22,7 +22,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Produto Microsoft Copilot Para trabalho](https://www.microsoft.com/pt-br/microsoft-365/copilot/copilot-for-work) - Assinatura de Agentes prontos baseado por funções -  [[TOP]]<br>
 
 [Prepare sua organização para o Microsoft 365 Copilot](https://learn.microsoft.com/en-us/training/paths/prepare-your-organization-microsoft-365-copilot/) - [[Base]] - Módulo 02 - ... <br>
-[Como preparar a sua organização para o Copilot para Microsoft 365](https://www.youtube.com/watch?v=dzS_SCpxgRI) - [[Base]] - 20:00 <br>
+[Como preparar a sua organização para o Copilot para Microsoft 365](https://www.youtube.com/watch?v=dzS_SCpxgRI) - [[Base]] - OK <br>
 [Jornada MS Skills: Prepare-se para o Copilot para Microsoft 365](https://www.youtube.com/watch?v=frFSBVt7mvQ) <br>
 [Jornada MS Skills: Licenciamento do Copilot e suporte do Microsoft 365](https://www.youtube.com/watch?v=2Dk6F7pgrFA) <br>
 [Abertura do Módulo Introdução ao Microsoft Copilot Studi](https://www.youtube.com/watch?v=orbNlJb1vMU&list=PLhNr-BWO36XliQ8O20kkneVFikHJqRRGA) <br>
