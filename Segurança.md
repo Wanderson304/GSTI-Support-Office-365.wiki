@@ -45,6 +45,8 @@ Ajuste a Rota, continue estudando segurança do Office 365
 - Usar o Configuration analyzer para avaliar as politicas de e-mail recomendáveis - [Veja AQUI](https://security.microsoft.com/configurationAnalyzer?viewid=standardSetting&tid=60daec55-2c6f-41a7-8d3f-e7cc4d9daf26) <br>
 - Ativar Standard Preset Security Policy no Defender for MS365 - [Veja AQUI](https://www.linkedin.com/posts/wanderson-silva-ele-dele-995154105_ativar-standard-preset-security-policy-para-activity-7326713389726982144-qfd1?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) <br>
 - Aplicar politicas de Safe Link e Anexos Seguros [Veja AQUI](https://hotmart.com/pt-BR/club/aki-treinamentos/products/3834281/content/94JBjrkj4g?source=CLASS_MODULES_LIST) - [[TOP]] <br>
+- Ativar Politica de litigio para E-mails (E-mails) <br>
+- Ativar Politica de retenção no Microsoft Purview (Dados) <br>
 
 **Outros**
 
