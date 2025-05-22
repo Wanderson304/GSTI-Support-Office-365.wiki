@@ -32,6 +32,7 @@ Associado a [Politicas de segurança](https://github.com/Wanderson304/GSTI-Suppo
 [Segurança e conformidade no Microsoft 365](https://www.youtube.com/watch?v=ckCAY0gP1Hk) <br>
 [ESPECIALISTA EM MICROSOFT DEFENDER PARA OFFICE 365](https://pay.hotmart.com/A97969107G?off=g22d3tl3&checkoutMode=10&bid=1743627367520) - [[Maratonar]] <br>
 [Acesso Condicional do Microsoft Entra na Prática](https://hotmart.com/pt-br/marketplace/produtos/acesso-condicional-do-microsoft-entra-na-pratica/P99055129X) <br>
+[Fortaleza Digital - Microsoft Defender](https://hotmart.com/pt-br/marketplace/produtos/fortaleza-digital-microsoft-defender?gad_source=2&gclid=Cj0KCQjwlrvBBhDnARIsAHEQgOSkDm3MaDUq6GGq650CAe1Yyh9OJLXULMNdjMlPSWBIdZ3DRUAO-nIaAllHEALw_wcB) <br>
 
 Ajuste a Rota, continue estudando segurança do Office 365
 
