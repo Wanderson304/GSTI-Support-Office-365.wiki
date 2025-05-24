@@ -27,7 +27,7 @@
 - [MX Lookup](https://mxtoolbox.com/MXLookup.aspx) - Consultar saude do [[dominio]]<br>
 - [Domain checker](https://domain-checker.valimail.com/dmarc/) - Validar se as politicas do [[ DMARC ]] e [[ SPF ]] estão habilitadas  <br>
 - [Talos Cisco](https://talosintelligence.com/?_ga=2.106799755.906551272.1702609506-906295981.1702609506) - Verificar reputação de e-mail/dominio - [Niveis de reputação](https://support.talosintelligence.com/docs/web-rep-levels/)<br>
-
+- [Entra Authentication methods report](https://ourcloudnetwork.com/create-a-free-interactive-entra-authentication-methods-report/)  - Report de MFA<br>
 
 - [SARA](https://www.microsoft.com/en-us/download/100607) <br>
 - [SharePoint (SPMT)](https://docs.microsoft.com/pt-br/sharepointmigration/introducing-the-sharepoint-migration-tool) - Ferramenta de migração <br>
