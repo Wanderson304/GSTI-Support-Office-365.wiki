@@ -23,8 +23,8 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 
 [Prepare sua organização para o Microsoft 365 Copilot](https://learn.microsoft.com/en-us/training/paths/prepare-your-organization-microsoft-365-copilot/) - [[Base]] - OK <br>
 [Como preparar a sua organização para o Copilot para Microsoft 365](https://www.youtube.com/watch?v=dzS_SCpxgRI) - [[Base]] - OK <br>
-[Jornada MS Skills: Prepare-se para o Copilot para Microsoft 365](https://www.youtube.com/watch?v=frFSBVt7mvQ) - 01:30:00 <br>
-[Jornada MS Skills: Licenciamento do Copilot e suporte do Microsoft 365](https://www.youtube.com/watch?v=2Dk6F7pgrFA) <br>
+[Jornada MS Skills: Prepare-se para o Copilot para Microsoft 365](https://www.youtube.com/watch?v=frFSBVt7mvQ) - OK <br>
+[Jornada MS Skills: Licenciamento do Copilot e suporte do Microsoft 365](https://www.youtube.com/watch?v=2Dk6F7pgrFA) - ... <br>
 [Jornada MS Skills: Gerenciar a segurança de dados do Copilot para Microsoft 365](https://www.youtube.com/watch?v=faM8d-aE05Q) <br>
 [Jornada MS Skills 1: Introdução aos Apps e serviços do Microsoft 365](https://www.youtube.com/watch?v=4vImACeIHvE) <br>
 [Abertura do Módulo Introdução ao Microsoft Copilot Studio](https://www.youtube.com/watch?v=orbNlJb1vMU&list=PLhNr-BWO36XliQ8O20kkneVFikHJqRRGA) <br>
