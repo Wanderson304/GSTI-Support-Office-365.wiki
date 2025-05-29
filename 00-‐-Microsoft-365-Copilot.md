@@ -27,6 +27,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Jornada MS Skills: Licenciamento do Copilot e suporte do Microsoft 365](https://www.youtube.com/watch?v=2Dk6F7pgrFA) - 00:10:00 <br>
 [Jornada MS Skills: Gerenciar a segurança de dados do Copilot para Microsoft 365](https://www.youtube.com/watch?v=faM8d-aE05Q) <br>
 [Jornada MS Skills 1: Introdução aos Apps e serviços do Microsoft 365](https://www.youtube.com/watch?v=4vImACeIHvE) <br>
+[Jornada MS Skills: Segurança e conformidade no Microsoft 365](https://www.youtube.com/watch?v=ckCAY0gP1Hk&t=1060s) <br>
 [Abertura do Módulo Introdução ao Microsoft Copilot Studio](https://www.youtube.com/watch?v=orbNlJb1vMU&list=PLhNr-BWO36XliQ8O20kkneVFikHJqRRGA) <br>
 
 [Copilot - Microsoft 365 Copilot Office - Na Prática](https://www.udemy.com/course/copilot-microsoft-365-copilot-office-na-pratica/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_GammaCatchall_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Gamma&funnel=Conversion&utm_content=&utm_term=_._ag_171903008064_._ad_706479958704_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQiAu8W6BhC-ARIsACEQoDBDpy4txWfKurhLVT9xuNSS8E_EDnd1uAAokc0FPyKx-Tuoh-hglukaAqPyEALw_wcB&couponCode=PLOYALTY0923) <br>
