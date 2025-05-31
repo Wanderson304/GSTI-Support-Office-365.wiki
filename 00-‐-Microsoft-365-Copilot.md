@@ -55,6 +55,16 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Como projetar e implementar uma solução de IA do Microsoft Azure](https://learn.microsoft.com/pt-br/training/courses/ai-102t00#course-syllabus) <br>
 [Microsoft Azure AI-102 - Simulado Completo 2024](https://www.udemy.com/course/ai-102-microsoft-azure-ai-engineer-associate-2024/?couponCode=24T3MT120924) <br>
 
+**Roteiros**
+
+[Capacitar a sua força de trabalho com Microsoft 365 Copilot Casos de Utilização](https://learn.microsoft.com/pt-br/training/paths/empower-workforce-copilot-use-cases/) <br>
+[Capacitar a sua força de trabalho com Microsoft 365 Copilot Casos de Utilização](https://learn.microsoft.com/pt-br/training/paths/empower-workforce-copilot-use-cases/) <br>
+[Criar pedidos eficazes para Microsoft 365 Copilot](https://learn.microsoft.com/en-us/training/paths/craft-effective-prompts-copilot-microsoft-365/) <br>
+[Transformar os seus processos empresariais diários com agentes](https://learn.microsoft.com/pt-br/training/paths/implement-no-code-copilot-agents-microsoft-365-sharepoint/) <br>
+[Criar agentes no Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/training/paths/create-extend-custom-copilots-microsoft-copilot-studio/) <br>
+[Criar agentes com o Microsoft Copilot Studio: Workshop Online](https://learn.microsoft.com/pt-br/training/paths/power-virtual-agents-workshop/) <br>
+[Estender e gerenciar agentes do Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/training/paths/power-virtual-agents-enhance/) <br>
+
 **Outros**
 
 [Dash do Copilot](https://insights.cloud.microsoft/?s=shell&user_email=wanderson.silva@contactpoint.com.br#/CopilotDashboard/) - Painel de adoção do Copilot <br>
