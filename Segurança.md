@@ -50,6 +50,7 @@ Ajuste a Rota, continue estudando segurança do Office 365
 - Aplicar politicas de Safe Link e Anexos Seguros [Veja AQUI](https://hotmart.com/pt-BR/club/aki-treinamentos/products/3834281/content/94JBjrkj4g?source=CLASS_MODULES_LIST) - [[TOP]] <br>
 - Ativar Politica de litigio para E-mails (E-mails) <br>
 - Ativar Politica de retenção no Microsoft Purview (Dados) <br>
+- Criar revisões de acesso a grupos [Veja AQUI](https://learn.microsoft.com/pt-br/entra/id-governance/create-access-review) <br>
 
 **Outros**
 
