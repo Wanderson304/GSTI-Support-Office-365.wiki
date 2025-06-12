@@ -7,6 +7,7 @@
 Associado a [Microsoft-Purview](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/8.0-Microsoft-Purview) <br>
 Associado a [Ferramentas](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/Ferramentas) <br>
 Associado a [Politicas de segurança](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/Politicas-de-Seguran%C3%A7a) - [[TOP]] <br> 
+Associado a [Defender para Endpoint](https://github.com/Wanderson304/Windows-10/wiki/Defender-para-Endpoint) <br>
 
 [ScubaGear](https://github.com/cisagov/ScubaGear) - [[Ferramenta de avaliação de segurança - TOP]]<br>
 
