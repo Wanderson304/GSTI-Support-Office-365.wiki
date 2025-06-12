@@ -20,7 +20,6 @@ Associado a [Defender para Endpoint](https://github.com/Wanderson304/Windows-10/
 [Documentação Conditional Access](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-all-users-mfa) <br>
 [Deep Dive Anti-Spam no Microsoft 365](https://www.youtube.com/watch?v=m5wiCboMG7o&t=2s) <br>
 [How you can Implement Zero trust Model in your org.| Microsoft Security](https://www.youtube.com/watch?v=dOVvsitdcjY&list=PLnofsbkCZrWnN96_-7YGLuiT4GtIJHlhi) <br>
-Realizar configurações de usuarios no Entra ID - [Veja AQUI](https://hotmart.com/pt-BR/club/security-academy360/products/5088934/content/RO981kym7P) - [[TOP]] <br>
 
 **Treinamentos**
 
@@ -52,6 +51,7 @@ Ajuste a Rota, continue estudando segurança do Office 365
 - Ativar Politica de litigio para E-mails (E-mails) <br>
 - Ativar Politica de retenção no Microsoft Purview (Dados) <br>
 - Criar revisões de acesso a grupos [Veja AQUI](https://learn.microsoft.com/pt-br/entra/id-governance/create-access-review) <br>
+- Realizar configurações de usuários INTERNO E EXTERNO no Entra ID - [Veja AQUI](https://hotmart.com/pt-BR/club/security-academy360/products/5088934/content/RO981kym7P) - [[TOP]] <br>
 
 **Outros**
 
