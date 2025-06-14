@@ -40,6 +40,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Capacite sua força de trabalho com Casos de uso do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4004) <br>
 [Copilot Studio: Criando Agents de IA do Zero ao Avançado!](https://www.udemy.com/course/copilot-studio-criando-agents-de-ia-do-zero-ao-avancado/?referralCode=607E83BBEB95A18B734F&couponCode=2021PM25) <br>
 [Especialista em Habilitação de Usuário do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4007) <br>
+[Microsoft Copilot Studio]() <br>
 
 **Microsoft Certified: Azure AI Fundamentals - IA-900**
 
@@ -54,6 +55,7 @@ Associado a [Azure-IA](https://github.com/Wanderson304/Azure-IA/wiki/Forma%C3%A7
 [AI-900 AZURE AI FUNDAMENTALS - Microsoft Capacitation Week](https://www.youtube.com/watch?v=_dBmzUhKNwk) <br>
 [printAI900](https://www.youtube.com/hashtag/sprintai900) <br>
 [Introdução Prática ao Azure AI e Azure OpenAI Models](https://www.youtube.com/watch?v=EsvMqKzUsMA) <br>
+[Microsoft AI for Tech - Copilot Studio](https://www.dio.me/bootcamp/microsoft-copilot-studio)<br>
 
 **Microsoft Certified: Azure AI Engineer Associate cursos - IA-102**
 
