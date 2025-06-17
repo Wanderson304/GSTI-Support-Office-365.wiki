@@ -32,8 +32,8 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Jornada MS Skills: Segurança e conformidade no Microsoft 365](https://www.youtube.com/watch?v=ckCAY0gP1Hk&t=1060s) <br>
 
 [Abertura do Módulo Introdução ao Microsoft Copilot Studio](https://www.youtube.com/watch?v=orbNlJb1vMU&list=PLhNr-BWO36XliQ8O20kkneVFikHJqRRGA) - OK <br>
-[Abertura do Módulo Gerenciar Tópicos no Microsoft Copilot Studio](https://www.youtube.com/watch?v=eUaVkLHJ_qc&list=PLhNr-BWO36Xnj4V-s_y8MPx9RoG2CPS6O) - ... <br>
-[Abertura - Trabalhar com Entidades e Variáveis no Microsoft Copilot Studio](https://www.youtube.com/watch?v=54rWe4sx-xA&list=PLhNr-BWO36Xn5V2MQ43DnW6AMTbZ4F4Jn) <br>
+[Abertura do Módulo Gerenciar Tópicos no Microsoft Copilot Studio](https://www.youtube.com/watch?v=eUaVkLHJ_qc&list=PLhNr-BWO36Xnj4V-s_y8MPx9RoG2CPS6O) - OK <br>
+[Abertura - Trabalhar com Entidades e Variáveis no Microsoft Copilot Studio](https://www.youtube.com/watch?v=54rWe4sx-xA&list=PLhNr-BWO36Xn5V2MQ43DnW6AMTbZ4F4Jn) - ... <br>
 [Criar e publicar agentes com o Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/training/paths/work-power-virtual-agents/) <br>
 
 [Copilot - Microsoft 365 Copilot Office - Na Prática](https://www.udemy.com/course/copilot-microsoft-365-copilot-office-na-pratica/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_GammaCatchall_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Gamma&funnel=Conversion&utm_content=&utm_term=_._ag_171903008064_._ad_706479958704_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQiAu8W6BhC-ARIsACEQoDBDpy4txWfKurhLVT9xuNSS8E_EDnd1uAAokc0FPyKx-Tuoh-hglukaAqPyEALw_wcB&couponCode=PLOYALTY0923) <br>
