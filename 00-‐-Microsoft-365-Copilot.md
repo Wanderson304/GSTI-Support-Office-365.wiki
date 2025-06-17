@@ -30,13 +30,16 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Jornada MS Skills: Gerenciar a segurança de dados do Copilot para Microsoft 365](https://www.youtube.com/watch?v=faM8d-aE05Q) <br>
 [Jornada MS Skills 1: Introdução aos Apps e serviços do Microsoft 365](https://www.youtube.com/watch?v=4vImACeIHvE) <br>
 [Jornada MS Skills: Segurança e conformidade no Microsoft 365](https://www.youtube.com/watch?v=ckCAY0gP1Hk&t=1060s) <br>
+
 [Abertura do Módulo Introdução ao Microsoft Copilot Studio](https://www.youtube.com/watch?v=orbNlJb1vMU&list=PLhNr-BWO36XliQ8O20kkneVFikHJqRRGA) <br>
+[Abertura do Módulo Gerenciar Tópicos no Microsoft Copilot Studio](https://www.youtube.com/watch?v=eUaVkLHJ_qc&list=PLhNr-BWO36Xnj4V-s_y8MPx9RoG2CPS6O) <br>
+[bertura - Trabalhar com Entidades e Variáveis no Microsoft Copilot Studio](https://www.youtube.com/watch?v=54rWe4sx-xA&list=PLhNr-BWO36Xn5V2MQ43DnW6AMTbZ4F4Jn) <br>
 [Criar e publicar agentes com o Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/training/paths/work-power-virtual-agents/) <br>
 
 [Copilot - Microsoft 365 Copilot Office - Na Prática](https://www.udemy.com/course/copilot-microsoft-365-copilot-office-na-pratica/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_GammaCatchall_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Gamma&funnel=Conversion&utm_content=&utm_term=_._ag_171903008064_._ad_706479958704_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQiAu8W6BhC-ARIsACEQoDBDpy4txWfKurhLVT9xuNSS8E_EDnd1uAAokc0FPyKx-Tuoh-hglukaAqPyEALw_wcB&couponCode=PLOYALTY0923) <br>
 [Microsoft Copilot - Utilizando a IA Copilot da Microsoft](https://www.udemy.com/course/microsoft-copilot-utilizando-a-ia-copilot-da-microsoft/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_Beta_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Beta&funnel=Conversion&utm_content=&utm_term=_._ag_164619374146_._ad_706585633340_._kw__._de_c_._dm__._pl__._ti_dsa-2328541783155_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjwqIm_BhDnARIsAKBYcmuMfrnE9DUXLW9mCRpPhxNKNZyaSKjZPWlmvC8EvOFQkKf6ZiXR5VwaAislEALw_wcB&couponCode=2021PM25) <br>
-
 [Capacite sua força de trabalho com Casos de uso do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4004) <br>
+
 [Copilot Pro o GPT-4 do ChatGPT Plus no Excel, PowerPoint etc](https://www.udemy.com/course/copilot-pro/?couponCode=PLOYALTY0923) <br>
 [Capacite sua força de trabalho com Casos de uso do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4004) <br>
 [Copilot Studio: Criando Agents de IA do Zero ao Avançado!](https://www.udemy.com/course/copilot-studio-criando-agents-de-ia-do-zero-ao-avancado/?referralCode=607E83BBEB95A18B734F&couponCode=2021PM25) <br>
