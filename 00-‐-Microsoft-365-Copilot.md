@@ -10,8 +10,6 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 
 [Doc Geral](https://learn.microsoft.com/pt-br/copilot/microsoft-365/) <br>
 [Doc Técnica](https://learn.microsoft.com/pt-br/copilot/microsoft-365/microsoft-365-copilot-overview) <br>
-[Doc Geral - Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/microsoft-copilot-studio/) <br>
-[Doc Técnica - Microsoft Copilot Studio](https://learn.microsoft.com/pt-br/microsoft-copilot-studio/fundamentals-what-is-copilot-studio) <br>
 [Doc Técnica - Diretrizes do MS Studio](https://learn.microsoft.com/pt-br/microsoft-copilot-studio/guidance/) <br>
 
 [Doc Promova a adoção do Microsoft 365 Copilot em toda a sua organização](https://learn.microsoft.com/en-us/training/modules/implement-microsoft-365-copilot/8-drive-microsoft-365-copilot-adoption) - [[TOP]] <br>
