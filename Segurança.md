@@ -52,6 +52,7 @@ Ajuste a Rota, continue estudando segurança do Office 365
 - Ativar Politica de retenção no Microsoft Purview (Dados) <br>
 - Criar revisões de acesso a grupos [Veja AQUI](https://learn.microsoft.com/pt-br/entra/id-governance/create-access-review) <br>
 - Realizar configurações de usuários INTERNO E EXTERNO no Entra ID - [Veja AQUI](https://hotmart.com/pt-BR/club/security-academy360/products/5088934/content/RO981kym7P) - [[TOP]] <br>
+- Configurar Compartilhamento a Nível Organizacional - [Veja Aqui](https://hotmart.com/pt-BR/club/aki-treinamentos/products/3834281/content/M7GaZ1zr4w) <br>
 
 **Outros**
 
