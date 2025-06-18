@@ -28,6 +28,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Jornada MS Skills: Gerenciar a segurança de dados do Copilot para Microsoft 365](https://www.youtube.com/watch?v=faM8d-aE05Q) - 00:40:00 <br>
 [Jornada MS Skills 1: Introdução aos Apps e serviços do Microsoft 365](https://www.youtube.com/watch?v=4vImACeIHvE) <br>
 [Jornada MS Skills: Segurança e conformidade no Microsoft 365](https://www.youtube.com/watch?v=ckCAY0gP1Hk&t=1060s) <br>
+[Capacite sua força de trabalho com Casos de uso do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4004) <br>
 [Especialista em Habilitação de Usuário do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4007) <br>
 
 [Abertura do Módulo Introdução ao Microsoft Copilot Studio](https://www.youtube.com/watch?v=orbNlJb1vMU&list=PLhNr-BWO36XliQ8O20kkneVFikHJqRRGA) - OK <br>
@@ -40,7 +41,6 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 [Capacite sua força de trabalho com Casos de uso do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4004) <br>
 
 [Copilot Pro o GPT-4 do ChatGPT Plus no Excel, PowerPoint etc](https://www.udemy.com/course/copilot-pro/?couponCode=PLOYALTY0923) <br>
-[Capacite sua força de trabalho com Casos de uso do Microsoft 365 Copilot](https://learn.microsoft.com/pt-br/training/courses/ms-4004) <br>
 [Copilot Studio: Criando Agents de IA do Zero ao Avançado!](https://www.udemy.com/course/copilot-studio-criando-agents-de-ia-do-zero-ao-avancado/?referralCode=607E83BBEB95A18B734F&couponCode=2021PM25) <br>
 [Microsoft AI for Tech - Copilot Studio](https://www.dio.me/bootcamp/microsoft-copilot-studio) <br>
 
